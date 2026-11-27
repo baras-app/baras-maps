@@ -12,4 +12,10 @@ an area the first time a fight there is replayed, and keeps them.
 The app reads `pages.toml` and the images from the `main` branch, so a push here reaches users without an
 app release. File names are permanent: the app never re-downloads an image it already has.
 
-The images are game assets of Star Wars: The Old Republic, © Lucasfilm Ltd. and Broadsword Online Games.
+## Disclaimer
+
+BARAS is a fan-made project and is not affiliated with, endorsed by, or connected to Electronic Arts Inc., Broadsword Online Games Inc., or Lucasfilm Ltd.
+
+Star Wars: The Old Republic and all related properties, including logos, character names, and game assets, are trademarks or registered trademarks of Lucasfilm Ltd. and/or Electronic Arts Inc. The map images in this repository are game assets and remain the property of their owners.
+
+This project is provided free of charge for personal, non-commercial use only.
