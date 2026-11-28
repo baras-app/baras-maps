@@ -2,6 +2,90 @@
 # Map pages of each area, smallest first: an entity is on the first page that contains it.
 
 [[area]]
+id = 137438993104
+name = "ancient_hypergate"
+
+[[area.maps]]
+image = "ancient_hypergate__map_area_ancient_hypergate.webp"
+label = "Area Ancient Hypergate"
+sha256 = "150238fb5307df4639bded998733c86499e5efe78d2efb0c30ce6c4d7dde79d1"
+min_x = -217.21
+max_x = 246.42
+min_y = -234.01
+max_y = 229.62
+
+[[area.maps]]
+image = "ancient_hypergate__map_ancient_hypergate2.webp"
+label = "Ancient Hypergate2"
+sha256 = "5df6445c08dff558fb68bbd3563d89f972caa1cd4ca4284e537d5f1b3d8f0cc2"
+min_x = -222.11
+max_x = 252.76
+min_y = -236.92
+max_y = 237.95
+
+[[area]]
+id = 137438956902
+name = "civil_war"
+
+[[area.maps]]
+image = "civil_war__map_hub1.webp"
+label = "Hub1"
+sha256 = "1806528e71969622aa0b9b783119970d725c9d1a2511ed3236ef814ad21a8871"
+min_x = -171.60
+max_x = 158.20
+min_y = -162.99
+max_y = 166.81
+
+[[area.maps]]
+image = "civil_war__map_world.webp"
+label = "World"
+sha256 = "2553ed2bb0e821caa8e1e6bc70849d8f78b9bec979793e105b742e7a504be5ac"
+min_x = -393.84
+max_x = 478.67
+min_y = -458.90
+max_y = 413.61
+
+[[area]]
+id = 137438993370
+name = "corellia_square"
+
+[[area.maps]]
+image = "corellia_square__corellia_arena_teama_spawn.webp"
+label = "Corellia Arena Teama Spawn"
+sha256 = "222368250d4c4e4d47b85f6106f4174485e410ec0f913d52c93535ef8f749ec6"
+min_x = 66.25
+max_x = 105.30
+min_y = -106.10
+max_y = -67.05
+
+[[area.maps]]
+image = "corellia_square__corellia_arena_teamb_spawn.webp"
+label = "Corellia Arena Teamb Spawn"
+sha256 = "0b97171332a572c77f160724108d9ed9ebf76c02a959c47298c37b0b4111879b"
+min_x = -106.22
+max_x = -66.23
+min_y = 66.60
+max_y = 106.59
+
+[[area.maps]]
+image = "corellia_square__corellia_arena.webp"
+label = "Corellia Arena"
+sha256 = "dd273f86ee11d8b1b3c303d92f940575a4631f532574d220a6d6564f90381581"
+min_x = -95.09
+max_x = 93.23
+min_y = -93.85
+max_y = 94.47
+
+[[area.maps]]
+image = "corellia_square__corellia_arena_world_map.webp"
+label = "Corellia Arena World Map"
+sha256 = "e129250ca3bbc8a855909924914a9e587c0ae865c6a01c84c90c0503b120a61a"
+min_x = -267.33
+max_x = 295.71
+min_y = -302.61
+max_y = 260.44
+
+[[area]]
 id = 833571547775792
 name = "dxun"
 
@@ -942,6 +1026,247 @@ min_y = -133.15
 max_y = 280.59
 
 [[area]]
+id = 137438953518
+name = "huttball_quesh"
+
+[[area.maps]]
+image = "huttball_quesh__world_map.webp"
+label = "World Map"
+sha256 = "67e2dba8fc77371b3a245c96be01fa77a5a81b40e0f86024899437c6b635b4a2"
+min_x = -73.13
+max_x = 74.71
+min_y = -73.94
+max_y = 73.90
+
+[[area]]
+id = 137438988866
+name = "huttball_the_pit"
+
+[[area.maps]]
+image = "huttball_the_pit__map_pvp_arena_spawn_rotworms.webp"
+label = "Pvp Arena Spawn Rotworms"
+sha256 = "f9bc76a0e63fb7f75905f83140dec3eb7b9bae9727cbbe3f64119254ae7f2aaa"
+min_x = -199.80
+max_x = -123.79
+min_y = -68.16
+max_y = 7.85
+
+[[area.maps]]
+image = "huttball_the_pit__map_pvp_arena_spawn_frogdogs.webp"
+label = "Pvp Arena Spawn Frogdogs"
+sha256 = "f11e213d1e308be7b6eb69c58e4288140735c82ad3b3836e8260a164f45fd55e"
+min_x = 123.67
+max_x = 200.04
+min_y = -8.04
+max_y = 68.34
+
+[[area.maps]]
+image = "huttball_the_pit__map_pvp_arena.webp"
+label = "Pvp Arena"
+sha256 = "897502b47e5ee33bbed3f67ac33d9e00c13160bba6a3e46f3323bd35023844f0"
+min_x = -144.33
+max_x = 144.28
+min_y = -144.02
+max_y = 144.59
+
+[[area]]
+id = 833571547775746
+name = "huttball_vandin"
+
+[[area.maps]]
+image = "huttball_vandin__north_to_central.webp"
+label = "North To Central"
+sha256 = "2793c036271bb2798c162677be1b33c32a3d38fbba2f1f700fa3af70605c8050"
+min_x = 68.46
+max_x = 81.23
+min_y = -20.14
+max_y = -7.36
+
+[[area.maps]]
+image = "huttball_vandin__west_cafe.webp"
+label = "West Cafe"
+sha256 = "1f548b4129e3cf26312049ea7ffe6502f5496a93486bd7f124ade9517b0ae8cc"
+min_x = 388.01
+max_x = 418.95
+min_y = -106.11
+max_y = -75.16
+
+[[area.maps]]
+image = "huttball_vandin__hideout.webp"
+label = "Hideout"
+sha256 = "3b0991585e9d405822a518f35b4247db1acd40d23b9da4f92c748a237f1e93ab"
+min_x = 205.08
+max_x = 236.13
+min_y = -12.13
+max_y = 18.92
+min_z = 33.50
+max_z = 51.89
+
+[[area.maps]]
+image = "huttball_vandin__south_cafe.webp"
+label = "South Cafe"
+sha256 = "e2e13e22feed54f65d59944d85d2c89c2f6c3ed8b67fb3dd0ea7554b2f9d88bb"
+min_x = -45.04
+max_x = -13.91
+min_y = 152.60
+max_y = 183.73
+
+[[area.maps]]
+image = "huttball_vandin__hallway_to_hangar.webp"
+label = "Hallway To Hangar"
+sha256 = "41759e8b3c8afc8e504afb19724ea1e09aa9d6169c724c41e6b24afd433fb65a"
+min_x = -86.94
+max_x = -54.09
+min_y = -77.54
+max_y = -44.69
+
+[[area.maps]]
+image = "huttball_vandin__central_housing.webp"
+label = "Central Housing"
+sha256 = "e7ff4c36ed9373dd562e09367cbabba0abfa8eb6bed4e6af93f25f4ae0d8cc48"
+min_x = 191.93
+max_x = 250.09
+min_y = -52.97
+max_y = 5.19
+
+[[area.maps]]
+image = "huttball_vandin__south_housing.webp"
+label = "South Housing"
+sha256 = "f922685608246e33a01b156f0816014fe16e896c0ba5709d98cc5c6a247034d7"
+min_x = -11.89
+max_x = 49.09
+min_y = 159.49
+max_y = 220.48
+
+[[area.maps]]
+image = "huttball_vandin__warehouse.webp"
+label = "Warehouse"
+sha256 = "057c981f6f5d3f450896110731df3261ed133b3d538a739a41fa1b5a5dbb1863"
+min_x = -12.95
+max_x = 50.33
+min_y = 29.33
+max_y = 92.60
+
+[[area.maps]]
+image = "huttball_vandin__private_hangar.webp"
+label = "Private Hangar"
+sha256 = "a52ba730c30ba16cf07f6cc247a755f8da5ca26d144ac8206d0ec215e9e66b4d"
+min_x = -119.34
+max_x = -22.79
+min_y = -172.38
+max_y = -75.83
+
+[[area.maps]]
+image = "huttball_vandin__rotworm_spawn.webp"
+label = "Rotworm Spawn"
+sha256 = "bf50b83864c7fe1e5bb0f89c5f68c5e718f2b274ba3050f29b1066548f6470dc"
+min_x = -434.92
+max_x = -318.45
+min_y = 7.08
+max_y = 123.54
+
+[[area.maps]]
+image = "huttball_vandin__skyhook_bottom.webp"
+label = "Skyhook Bottom"
+sha256 = "6272b2c294a6e14571dc90f841e2ea0e9c670691b72418f4184fddaa0bf13bfc"
+min_x = 510.27
+max_x = 643.05
+min_y = -92.00
+max_y = 40.78
+
+[[area.maps]]
+image = "huttball_vandin__streets_west.webp"
+label = "Streets West"
+sha256 = "d5093950b3d7db708df9e613c76c0c90de4ad0efe691396b534ce7b59476fb11"
+min_x = 372.17
+max_x = 510.67
+min_y = -84.57
+max_y = 53.93
+
+[[area.maps]]
+image = "huttball_vandin__frogdog_spawn.webp"
+label = "Frogdog Spawn"
+sha256 = "371c0c95f951bbeba69a3fc4d510d5db4e9154d005cacd70a37461726dd6da13"
+min_x = -72.64
+max_x = 66.89
+min_y = -8.58
+max_y = 130.95
+
+[[area.maps]]
+image = "huttball_vandin__treasure_ship_top.webp"
+label = "Treasure Ship Top"
+sha256 = "f038d1dd7f300920354a9f58cbafe7199d9d84855d1bc4d4f5d5fc6e25a6f24a"
+min_x = 937.07
+max_x = 1089.87
+min_y = 116.73
+max_y = 269.53
+min_z = 1522.33
+max_z = 1556.40
+
+[[area.maps]]
+image = "huttball_vandin__skyhook_top.webp"
+label = "Skyhook Top"
+sha256 = "bacf5fff71b354a11db820b2bb7d30ca33f7b41e6bdab6f921e84ff8a78414b6"
+min_x = 740.98
+max_x = 919.14
+min_y = 18.16
+max_y = 196.33
+
+[[area.maps]]
+image = "huttball_vandin__streets_central.webp"
+label = "Streets Central"
+sha256 = "051f7eb733b221f86bc27847f3098da162f50ef09483f0d2d9ce6707e8120b32"
+min_x = 75.11
+max_x = 289.54
+min_y = -43.85
+max_y = 170.57
+
+[[area.maps]]
+image = "huttball_vandin__treasure_ship_interior.webp"
+label = "Treasure Ship Interior"
+sha256 = "e5e1c9fbe311996a0a2d65b88f09d016baa6338bf385d47fdb5a4f8c7e993420"
+min_x = 751.40
+max_x = 986.11
+min_y = 140.56
+max_y = 375.27
+
+[[area.maps]]
+image = "huttball_vandin__streets_north.webp"
+label = "Streets North"
+sha256 = "83e80eba303b060dc6dd1f192fed3f6b01caf9fd3bef0f7aaa5e1b848c17b421"
+min_x = -159.28
+max_x = 91.31
+min_y = -109.06
+max_y = 141.53
+
+[[area.maps]]
+image = "huttball_vandin__arena.webp"
+label = "Arena"
+sha256 = "8ddabde3d082791c788d102f81718b2c29391553939b08d0e921b93c80f72448"
+min_x = -330.71
+max_x = -68.65
+min_y = -68.22
+max_y = 193.84
+
+[[area.maps]]
+image = "huttball_vandin__streets_south.webp"
+label = "Streets South"
+sha256 = "97421f8cf0740a544dd08cd4ca80266a048218e337074679e0a3bf89e02b7a00"
+min_x = -217.84
+max_x = 94.34
+min_y = -18.64
+max_y = 293.54
+
+[[area.maps]]
+image = "huttball_vandin__world_map.webp"
+label = "World Map"
+sha256 = "f6598ad15ec150c587bcdf19f1ec5e913b87e576501f23aaf4dfd4c02b684b33"
+min_x = -630.91
+max_x = 243.81
+min_y = -438.58
+max_y = 436.14
+
+[[area]]
 id = 833571547775669
 name = "karaggas_palace"
 
@@ -1054,6 +1379,59 @@ min_y = -735.18
 max_y = 779.63
 
 [[area]]
+id = 137438993381
+name = "makeb_mesa"
+
+[[area.maps]]
+image = "makeb_mesa__makeb_arena.webp"
+label = "Makeb Arena"
+sha256 = "56931b236e6cf44c987b4666331dbb2a2bc1b048f3af43db943daa50337b5c21"
+min_x = -92.00
+max_x = 92.00
+min_y = -94.00
+max_y = 90.00
+
+[[area.maps]]
+image = "makeb_mesa__makeb_arena_world.webp"
+label = "Makeb Arena World"
+sha256 = "cc16c9e572edbb577d51b0cfc42a813afec183b23b482dd9f84a5d872cc63de1"
+min_x = -92.00
+max_x = 92.00
+min_y = -94.00
+max_y = 90.00
+
+[[area]]
+id = 945872057669563
+name = "mandalorian_battle_ring"
+
+[[area.maps]]
+image = "mandalorian_battle_ring__beastpit_arena_interior.webp"
+label = "Beastpit Arena Interior"
+sha256 = "72c72b9e2099e43d9904ccebe5a6261abf7776898dbcfe8ba58fde13dec1cbb7"
+min_x = -23.34
+max_x = 23.46
+min_y = -23.44
+max_y = 23.36
+
+[[area.maps]]
+image = "mandalorian_battle_ring__beastpit_arena.webp"
+label = "Beastpit Arena"
+sha256 = "59b5b5c1e579728c8c2d40ebd0881cb9e554b4d40fdb012a10cc46d2e7da16a2"
+min_x = -71.50
+max_x = 71.50
+min_y = -71.50
+max_y = 71.50
+
+[[area.maps]]
+image = "mandalorian_battle_ring__world_map.webp"
+label = "World Map"
+sha256 = "971481cfafad104036a33890c832a42f1bf44f9d76614d48834cc180c67d4643"
+min_x = -97.30
+max_x = 96.95
+min_y = -92.00
+max_y = 102.25
+
+[[area]]
 id = 3541801830973440
 name = "monolith"
 
@@ -1074,6 +1452,139 @@ min_x = 824.63
 max_x = 1037.67
 min_y = -221.63
 max_y = -8.58
+
+[[area]]
+id = 137438992654
+name = "novare_coast"
+
+[[area.maps]]
+image = "novare_coast__map_pvp_denova_novare_coast.webp"
+label = "Pvp Denova Novare Coast"
+sha256 = "c3ad25f10d1cd95ccb95b7e106f0f8b82426c7eb1e91b5f45b47336ac801bca2"
+min_x = -194.90
+max_x = 195.91
+min_y = -185.69
+max_y = 205.12
+
+[[area.maps]]
+image = "novare_coast__map_pvp_denova_main.webp"
+label = "Pvp Denova Main"
+sha256 = "5b5c7d004536850ba33bbe3209cddeee6a898beef9d8b0590850e5dea068c7dd"
+min_x = -693.03
+max_x = 710.86
+min_y = -798.20
+max_y = 605.69
+
+[[area]]
+id = 833571547775744
+name = "odessen_proving_grounds"
+
+[[area.maps]]
+image = "odessen_proving_grounds__pvp_odessen.webp"
+label = "Pvp Odessen"
+sha256 = "1ccc4f8b4f3de27ba0a482eb554aa0e8a70a9d1a7967f91b24cf072993660a8a"
+min_x = -146.32
+max_x = 125.01
+min_y = -148.63
+max_y = 122.70
+
+[[area.maps]]
+image = "odessen_proving_grounds__world_map.webp"
+label = "World Map"
+sha256 = "5581818489ecb196d466d0bd09767ee7144a98d52d8b5c2804a260a8ab465a39"
+min_x = -173.40
+max_x = 143.04
+min_y = -185.27
+max_y = 131.17
+
+[[area]]
+id = 945872057669629
+name = "onderon_palatial_ruins"
+
+[[area.maps]]
+image = "onderon_palatial_ruins__frogdog_spawn.webp"
+label = "Frogdog Spawn"
+sha256 = "64fd3a4763589631c0aff8d2f6c3efd6f8cbc8c08b8bc5abdc5f32ba214f8417"
+min_x = 78.77
+max_x = 120.14
+min_y = -23.29
+max_y = 18.08
+
+[[area.maps]]
+image = "onderon_palatial_ruins__rotworm_spawn.webp"
+label = "Rotworm Spawn"
+sha256 = "9a688ecb4482db9c482135e642475f64a54ac0256b6ae71a453da426d22b6595"
+min_x = -121.51
+max_x = -78.63
+min_y = -22.80
+max_y = 20.07
+
+[[area.maps]]
+image = "onderon_palatial_ruins__onderon_arena.webp"
+label = "Onderon Arena"
+sha256 = "c3d15aa127dacf853a782ae533052fa3b79ae25974a1407ff697b6b36f78ae99"
+min_x = -83.87
+max_x = 81.92
+min_y = -83.82
+max_y = 81.97
+
+[[area.maps]]
+image = "onderon_palatial_ruins__world_map.webp"
+label = "World Map"
+sha256 = "03e6b55d609d308d92ef0176383ba04cb7f6dc146fe5bc9cdfbfaa04e15253b0"
+min_x = -267.33
+max_x = 295.71
+min_y = -302.61
+max_y = 260.44
+
+[[area]]
+id = 137438993376
+name = "orbital_station"
+
+[[area.maps]]
+image = "orbital_station__spacegarage_teama_spawn.webp"
+label = "Spacegarage Teama Spawn"
+sha256 = "a4bcf095b15ad85c18f1710cc34ba4f705623018612e2b3119f9bf46f348b02e"
+min_x = -15.73
+max_x = 16.20
+min_y = -99.74
+max_y = -67.80
+
+[[area.maps]]
+image = "orbital_station__spacegarage_teamb_spawn.webp"
+label = "Spacegarage Teamb Spawn"
+sha256 = "8b75200c65ad31d77e862127f63a65aae47111c80e06c27e043c2a7277ad6509"
+min_x = -16.18
+max_x = 16.65
+min_y = 66.93
+max_y = 99.77
+
+[[area.maps]]
+image = "orbital_station__spacegarage_arena_upper_level.webp"
+label = "Spacegarage Arena Upper Level"
+sha256 = "2621302f9f7dc4723531b1a7d82a776312717a3a8f95de944704d21d62534272"
+min_x = -33.03
+max_x = 33.12
+min_y = -34.18
+max_y = 31.96
+
+[[area.maps]]
+image = "orbital_station__spacegarage_arena.webp"
+label = "Spacegarage Arena"
+sha256 = "2196a66c6594ec3079fbb99b58cac7c5dd8ca472cbf275b3dfe72c40b55519ce"
+min_x = -67.81
+max_x = 68.10
+min_y = -67.78
+max_y = 68.12
+
+[[area.maps]]
+image = "orbital_station__spacegarage_arena_world.webp"
+label = "Spacegarage Arena World"
+sha256 = "9b3d0cf9cdc27ab48eff3fbaa2de6bbc3cf54c6b1611e914afa0cd1875f07880"
+min_x = -110.27
+max_x = 97.90
+min_y = -103.39
+max_y = 104.78
 
 [[area]]
 id = 945872057669657
@@ -1295,6 +1806,28 @@ min_y = -744.40
 max_y = 1060.72
 
 [[area]]
+id = 833571547775745
+name = "rishi_cove"
+
+[[area.maps]]
+image = "rishi_cove__rishi_arena_world.webp"
+label = "Rishi Arena World"
+sha256 = "59e523e2f2c382724d754921dd239fd6fd4247e864f0eda2332f97ed546ed86c"
+min_x = -83.08
+max_x = 80.95
+min_y = -80.26
+max_y = 83.78
+
+[[area.maps]]
+image = "rishi_cove__rishi_arena.webp"
+label = "Rishi Arena"
+sha256 = "c4e454424a772c0fe589318562f71521c3e3f315cbe0630733e57b7acd0ceec7"
+min_x = -98.58
+max_x = 98.50
+min_y = -99.47
+max_y = 97.61
+
+[[area]]
 id = 137438993037
 name = "scum_and_villainy"
 
@@ -1378,6 +1911,28 @@ min_x = -1247.99
 max_x = 1008.63
 min_y = -1153.90
 max_y = 1102.71
+
+[[area]]
+id = 137438993374
+name = "tatooine_canyon"
+
+[[area.maps]]
+image = "tatooine_canyon__tatooine_arena.webp"
+label = "Tatooine Arena"
+sha256 = "314cdccc0cc7ff00c23ebaa93b2259a289b2b5ab92ddd1fddf3c686fc27d1b51"
+min_x = -98.58
+max_x = 98.50
+min_y = -99.47
+max_y = 97.61
+
+[[area.maps]]
+image = "tatooine_canyon__tatooine_arena_world.webp"
+label = "Tatooine Arena World"
+sha256 = "5b605750cc827603ee85770969bde2d26619c5f1afdcbc4e59b5b8e2185c0513"
+min_x = -104.32
+max_x = 97.62
+min_y = -99.69
+max_y = 102.25
 
 [[area]]
 id = 3367426158755840
@@ -1954,6 +2509,91 @@ min_y = -37.89
 max_y = 99.64
 
 [[area]]
+id = 137438989517
+name = "voidstar"
+
+[[area.maps]]
+image = "voidstar__map_pvp_voidstar_cargo_hold_respawn.webp"
+label = "Pvp Voidstar Cargo Hold Respawn"
+sha256 = "fe6eda428331a32fe6a6c2ac59005289727a752f530e5e1c79e36e57b451fad1"
+min_x = 80.98
+max_x = 123.74
+min_y = -485.27
+max_y = -442.51
+
+[[area.maps]]
+image = "voidstar__map_pvp_voidstar_hangar_respawn.webp"
+label = "Pvp Voidstar Hangar Respawn"
+sha256 = "6047a576526904aa850728b7c98401808681a6bff3dd57969f1b16f8c3691092"
+min_x = -26.16
+max_x = 33.46
+min_y = -194.01
+max_y = -134.39
+
+[[area.maps]]
+image = "voidstar__map_pvp_voidstar_reactor_core_respawn.webp"
+label = "Pvp Voidstar Reactor Core Respawn"
+sha256 = "f9dab59149eb3a803e1e8825c342cf1ef55c472cf44fa1089e9dab4905b33bda"
+min_x = -33.91
+max_x = 26.11
+min_y = -375.94
+max_y = -315.92
+
+[[area.maps]]
+image = "voidstar__map_pvp_voidstar_datacore.webp"
+label = "Pvp Voidstar Datacore"
+sha256 = "ca94d6a8a9810506b8f29a3e8b13c94bda87fc5b4c3cc8544ed80274d61c8fdf"
+min_x = 38.32
+max_x = 169.81
+min_y = -542.38
+max_y = -410.89
+
+[[area.maps]]
+image = "voidstar__map_pvp_voidstar_hangar.webp"
+label = "Pvp Voidstar Hangar"
+sha256 = "ecdf6d69b2b44099d4d14b87b1c6540bafab5f2b51626dc3cfb1feddeddbfb33"
+min_x = -87.33
+max_x = 86.53
+min_y = -134.56
+max_y = 39.31
+
+[[area.maps]]
+image = "voidstar__map_pvp_voidstar_cargo_hold.webp"
+label = "Pvp Voidstar Cargo Hold"
+sha256 = "64aa87826ee92700faf0b0771b1f5c049c459efdf41cc3162f6b92a6685599c7"
+min_x = -48.94
+max_x = 125.63
+min_y = -488.01
+max_y = -313.45
+
+[[area.maps]]
+image = "voidstar__map_pvp_voidstar_reactor_core.webp"
+label = "Pvp Voidstar Reactor Core"
+sha256 = "0ddec0c5ba8372f695a02dc72949e17a12bb89c93c6c3cf580652c8394c6a7a2"
+min_x = -89.70
+max_x = 91.93
+min_y = -316.02
+max_y = -134.39
+
+[[area.maps]]
+image = "voidstar__map_pvp_voidstar_main.webp"
+label = "Pvp Voidstar Main"
+sha256 = "24beb40a4c9f29f20b1ca4c75f54c75e55fa65f6c019a57e4e5842de7711562b"
+min_x = -242.63
+max_x = 332.13
+min_y = -535.45
+max_y = 39.31
+
+[[area.maps]]
+image = "voidstar__map_pvp_voidstar_world.webp"
+label = "Pvp Voidstar World"
+sha256 = "e02bc2060ad90cfa1c9470207b4fcaee1a46618e81ea8d1ee5912b7925346948"
+min_x = -251.54
+max_x = 336.46
+min_y = -541.46
+max_y = 46.54
+
+[[area]]
 id = 137438993300
 name = "xenoanalyst"
 
@@ -1965,3 +2605,34 @@ min_x = -94.49
 max_x = 135.44
 min_y = -166.31
 max_y = 63.62
+
+[[area]]
+id = 945872057669561
+name = "yavin_ruins"
+
+[[area.maps]]
+image = "yavin_ruins__map2.webp"
+label = "2"
+sha256 = "0e69bc1a8d585b48ee72e9eedd4d3f33f398459eb3e2ec95f88c0a01b564bb99"
+min_x = -30.56
+max_x = 30.01
+min_y = -30.70
+max_y = 29.87
+
+[[area.maps]]
+image = "yavin_ruins__map1.webp"
+label = "1"
+sha256 = "9ce39b5e86f18d0a1d9bf3d5e557ec8623b4cf7944cf5b0fe2ea572afcb5316b"
+min_x = -191.67
+max_x = 164.11
+min_y = -167.73
+max_y = 188.05
+
+[[area.maps]]
+image = "yavin_ruins__world_map_yavin.webp"
+label = "World Map Yavin"
+sha256 = "46c009378f6508eb2440b94e6fdce34ee231d1258e32fe739f052eb01af22037"
+min_x = -393.84
+max_x = 478.67
+min_y = -458.90
+max_y = 413.61
