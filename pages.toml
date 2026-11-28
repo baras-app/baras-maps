@@ -8,6 +8,7 @@ name = "dxun"
 [[area.maps]]
 image = "dxun__int_stairway_to_heaven_01.webp"
 label = "Int Stairway To Heaven 01"
+sha256 = "98bfc6223ac0fc608fcbcf1ace68a0fec688bcad8255d558ec899d582c13c6e3"
 min_x = 98.47
 max_x = 131.95
 min_y = -61.74
@@ -18,6 +19,7 @@ max_z = 39.10
 [[area.maps]]
 image = "dxun__int_stairway_to_heaven_02.webp"
 label = "Int Stairway To Heaven 02"
+sha256 = "a9823fd4381a14ba14748fa36949d9233b5d6cddb15a9c72b9f5219997132b80"
 min_x = 98.44
 max_x = 131.92
 min_y = -61.74
@@ -28,6 +30,7 @@ max_z = 49.10
 [[area.maps]]
 image = "dxun__int_stairway_to_heaven_03.webp"
 label = "Int Stairway To Heaven 03"
+sha256 = "81112f1b1f0c21c1962485f64038bc3be93f693ff5b5b3188b99fff3849e90a7"
 min_x = 98.44
 max_x = 131.92
 min_y = -61.74
@@ -38,6 +41,7 @@ max_z = 59.10
 [[area.maps]]
 image = "dxun__int_stairway_to_heaven_04.webp"
 label = "Int Stairway To Heaven 04"
+sha256 = "b3a6c82499e2326e42751e21440918073de9d8f82f21730867cf1ff3cd86d1a7"
 min_x = 98.44
 max_x = 131.92
 min_y = -61.74
@@ -48,6 +52,7 @@ max_z = 69.10
 [[area.maps]]
 image = "dxun__int_stairway_to_heaven_05.webp"
 label = "Int Stairway To Heaven 05"
+sha256 = "81112f1b1f0c21c1962485f64038bc3be93f693ff5b5b3188b99fff3849e90a7"
 min_x = 98.44
 max_x = 131.92
 min_y = -61.74
@@ -58,6 +63,7 @@ max_z = 79.10
 [[area.maps]]
 image = "dxun__int_stairway_to_heaven_06.webp"
 label = "Int Stairway To Heaven 06"
+sha256 = "b5e4759fa3c5e59301b2bc6d02183d7539f9520079aa1a9863069e6ac959adcf"
 min_x = 98.44
 max_x = 131.92
 min_y = -61.74
@@ -68,6 +74,7 @@ max_z = 89.10
 [[area.maps]]
 image = "dxun__int_stairway_to_heaven_07.webp"
 label = "Int Stairway To Heaven 07"
+sha256 = "670e551e4f2d07bb7af1881cb8d6bde8608692a700151a48661350c46aff5c4a"
 min_x = 98.44
 max_x = 131.92
 min_y = -61.74
@@ -78,6 +85,7 @@ max_z = 99.10
 [[area.maps]]
 image = "dxun__int_stairway_to_heaven_08.webp"
 label = "Int Stairway To Heaven 08"
+sha256 = "454b2ce44acd46706356afbbeffe1a890b7d7a56fd147c7bf0a0e0aaa06db4f4"
 min_x = 98.44
 max_x = 131.92
 min_y = -61.74
@@ -88,6 +96,7 @@ max_z = 109.10
 [[area.maps]]
 image = "dxun__int_stairway_to_heaven_09.webp"
 label = "Int Stairway To Heaven 09"
+sha256 = "2ab64a18c77e1d50c499c04b8ca483a919e67ad0dd61f50f662218e273c142b0"
 min_x = 98.44
 max_x = 131.92
 min_y = -61.74
@@ -98,6 +107,7 @@ max_z = 119.10
 [[area.maps]]
 image = "dxun__int_stairway_to_hell_02.webp"
 label = "Int Stairway To Hell 02"
+sha256 = "6eb7144e35af72cd6a3e2bf1ea1ab0f547546efc4e15c4e399d6d3d08f2cb682"
 min_x = 285.43
 max_x = 320.91
 min_y = -190.34
@@ -108,6 +118,7 @@ max_z = 48.90
 [[area.maps]]
 image = "dxun__int_stairway_to_hell_03.webp"
 label = "Int Stairway To Hell 03"
+sha256 = "7b55bca117f712f1892c363f2ee40981e3ef8ba2668dc38b6fc91d4094cac8c5"
 min_x = 285.43
 max_x = 320.91
 min_y = -190.34
@@ -118,6 +129,7 @@ max_z = 58.90
 [[area.maps]]
 image = "dxun__int_stairway_to_hell_04.webp"
 label = "Int Stairway To Hell 04"
+sha256 = "d358ed2f751311276e5cf5d911395e4ada00285674252fb228b8b4a65ca502cf"
 min_x = 285.43
 max_x = 320.91
 min_y = -190.34
@@ -128,6 +140,7 @@ max_z = 68.90
 [[area.maps]]
 image = "dxun__int_stairway_to_hell_05.webp"
 label = "Int Stairway To Hell 05"
+sha256 = "7b55bca117f712f1892c363f2ee40981e3ef8ba2668dc38b6fc91d4094cac8c5"
 min_x = 285.43
 max_x = 320.91
 min_y = -190.34
@@ -138,6 +151,7 @@ max_z = 78.90
 [[area.maps]]
 image = "dxun__int_stairway_to_hell_06.webp"
 label = "Int Stairway To Hell 06"
+sha256 = "73a4f6d123304c08744da3e086f2bbff1efbfd21061c2e526c0b2abfc859e59b"
 min_x = 285.43
 max_x = 320.91
 min_y = -190.34
@@ -148,6 +162,7 @@ max_z = 88.90
 [[area.maps]]
 image = "dxun__int_stairway_to_hell_07.webp"
 label = "Int Stairway To Hell 07"
+sha256 = "04f5dbe64006060e074efa2c665624bf571d3de075f14730d91897438fbd5f9e"
 min_x = 285.43
 max_x = 320.91
 min_y = -190.34
@@ -158,6 +173,7 @@ max_z = 98.90
 [[area.maps]]
 image = "dxun__int_stairway_to_hell_08.webp"
 label = "Int Stairway To Hell 08"
+sha256 = "260d27bd3ec76f7b4be9181af4151ed89d03c138c7d1bf19621be7c0413c3433"
 min_x = 285.43
 max_x = 320.91
 min_y = -190.34
@@ -168,6 +184,7 @@ max_z = 108.90
 [[area.maps]]
 image = "dxun__int_stairway_to_hell_09.webp"
 label = "Int Stairway To Hell 09"
+sha256 = "48d00bd805388c33d650eedba96b3a5d5ebaa24d2cb2ae528433a08310f6905e"
 min_x = 285.43
 max_x = 320.91
 min_y = -190.34
@@ -178,6 +195,7 @@ max_z = 118.90
 [[area.maps]]
 image = "dxun__int_stairway_to_hell_10.webp"
 label = "Int Stairway To Hell 10"
+sha256 = "56296d8c0196d3712255f6981b3ecfd29540c1705a0510a97ff75c4261fb9b61"
 min_x = 278.56
 max_x = 320.91
 min_y = -191.80
@@ -188,6 +206,7 @@ max_z = 128.40
 [[area.maps]]
 image = "dxun__holding_pens_power_shed.webp"
 label = "Holding Pens Power Shed"
+sha256 = "a69b73dc1b766c487f5bdda9239d35814d1508684b6f666a405da082ed536463"
 min_x = 4.42
 max_x = 54.65
 min_y = -411.58
@@ -196,6 +215,7 @@ max_y = -361.36
 [[area.maps]]
 image = "dxun__int_stairway_to_hell_01.webp"
 label = "Int Stairway To Hell 01"
+sha256 = "a0e5312c999162daf6d7650a32e9827153ffdff908847e6b6b6b789b7f0e5623"
 min_x = 270.08
 max_x = 320.91
 min_y = -197.88
@@ -206,6 +226,7 @@ max_z = 38.90
 [[area.maps]]
 image = "dxun__int_lab_arrival.webp"
 label = "Int Lab Arrival"
+sha256 = "28c4c7667b0c540bf7ff91a8862a133b9c637a0984be983aed886b5f65711683"
 min_x = -6.28
 max_x = 51.75
 min_y = 103.28
@@ -214,6 +235,7 @@ max_y = 161.32
 [[area.maps]]
 image = "dxun__int_stairway_to_heaven_10.webp"
 label = "Int Stairway To Heaven 10"
+sha256 = "5973cc7b4c9421aee55c5d309aece4ef02a502ebb648d39596c01581b3ad002e"
 min_x = 92.02
 max_x = 157.41
 min_y = -61.74
@@ -224,6 +246,7 @@ max_z = 129.50
 [[area.maps]]
 image = "dxun__int_turret_room.webp"
 label = "Int Turret Room"
+sha256 = "6f653e8c25f62bf31be42934971f8a8c63d9b3fa3ad95f559950a7b406b20723"
 min_x = 222.91
 max_x = 288.35
 min_y = -166.71
@@ -232,6 +255,7 @@ max_y = -101.27
 [[area.maps]]
 image = "dxun__int_executive_lounge.webp"
 label = "Int Executive Lounge"
+sha256 = "b338dea8c7278c96b6b88efd1995b27e74040c5d72bb3d36a7e95cb335296084"
 min_x = 204.81
 max_x = 279.19
 min_y = -234.09
@@ -240,6 +264,7 @@ max_y = -159.72
 [[area.maps]]
 image = "dxun__holding_pens_security_room.webp"
 label = "Holding Pens Security Room"
+sha256 = "7fcf713bba64dac0d1712692d58079f5c7b8324b84639d33388c6db0a0a9b07c"
 min_x = -1.11
 max_x = 76.68
 min_y = -151.96
@@ -248,6 +273,7 @@ max_y = -74.17
 [[area.maps]]
 image = "dxun__int_lab_boss3_mid.webp"
 label = "Int Lab Boss3 Mid"
+sha256 = "d56eca7148b8b28cbba3711cd7db6712cf477eb954f012ee1661652345178f12"
 min_x = -9.91
 max_x = 90.77
 min_y = 181.60
@@ -256,6 +282,7 @@ max_y = 282.28
 [[area.maps]]
 image = "dxun__int_lab_boss3.webp"
 label = "Int Lab Boss3"
+sha256 = "6489bbde021d46415313d0966cf4b91500a9adce94ed0161b47c4c050a52b1a9"
 min_x = -9.91
 max_x = 90.77
 min_y = 181.60
@@ -264,6 +291,7 @@ max_y = 282.28
 [[area.maps]]
 image = "dxun__int_lab_boss3_top.webp"
 label = "Int Lab Boss3 Top"
+sha256 = "33e02183a1c75e32afd19aeff42a0a162b93e5970d2e96b77f2d10e3e6f49962"
 min_x = -14.70
 max_x = 90.77
 min_y = 186.40
@@ -272,6 +300,7 @@ max_y = 291.88
 [[area.maps]]
 image = "dxun__holding_pens_entrance.webp"
 label = "Holding Pens Entrance"
+sha256 = "907616af78cc27aa5ad1e8f36d870efd58e9a69f6d2e0801c678af0951090dd5"
 min_x = -303.99
 max_x = -186.91
 min_y = -186.19
@@ -280,6 +309,7 @@ max_y = -69.10
 [[area.maps]]
 image = "dxun__int_boss_4_arena.webp"
 label = "Int Boss 4 Arena"
+sha256 = "4766930ae80a08320b279acea223f76e0a94242eaf1bf7c14c7124cadc540af4"
 min_x = 189.53
 max_x = 327.95
 min_y = -339.04
@@ -288,6 +318,7 @@ max_y = -200.62
 [[area.maps]]
 image = "dxun__int_gene_forge.webp"
 label = "Int Gene Forge"
+sha256 = "13c1d71f792f7012c8b2eb40fb631f451e409df80c774dac39c9bed4a31c3681"
 min_x = 316.80
 max_x = 472.50
 min_y = -347.85
@@ -296,6 +327,7 @@ max_y = -192.15
 [[area.maps]]
 image = "dxun__int_lab_outer_research.webp"
 label = "Int Lab Outer Research"
+sha256 = "6b0119e2bed60718471bff2478aeba6d74c7dfcab5989ed72e6767f9dcb8e042"
 min_x = -116.20
 max_x = 40.47
 min_y = 134.88
@@ -304,6 +336,7 @@ max_y = 291.54
 [[area.maps]]
 image = "dxun__holding_pens_observation_hall.webp"
 label = "Holding Pens Observation Hall"
+sha256 = "057ce01f3c69775bd6e452cc1a16198d348fe260697e5eda137eeed19100dd5a"
 min_x = -187.11
 max_x = -0.23
 min_y = -198.16
@@ -312,6 +345,7 @@ max_y = -11.28
 [[area.maps]]
 image = "dxun__int_main_facility_level_1.webp"
 label = "Int Main Facility Level 1"
+sha256 = "4c298bf09c594088228048d3d34b139157b4123d56e8844878931af241866ab9"
 min_x = -168.28
 max_x = 35.75
 min_y = -95.83
@@ -320,6 +354,7 @@ max_y = 108.19
 [[area.maps]]
 image = "dxun__ext_spaceport.webp"
 label = "Ext Spaceport"
+sha256 = "228459a7efb36c7c567774dca53cbfbacc3ad694e721f0311024a7f26769c635"
 min_x = 140.87
 max_x = 359.22
 min_y = -160.65
@@ -328,6 +363,7 @@ max_y = 57.70
 [[area.maps]]
 image = "dxun__int_main_facility_level_2.webp"
 label = "Int Main Facility Level 2"
+sha256 = "7af55d28bb015743bd231bf400c749913f2eec10925a6e49255bbfed120b76c9"
 min_x = -110.25
 max_x = 147.32
 min_y = -102.73
@@ -336,6 +372,7 @@ max_y = 154.83
 [[area.maps]]
 image = "dxun__holding_pens_exterior.webp"
 label = "Holding Pens Exterior"
+sha256 = "06716040b4041a132e872eed812bd147b1297e9fbf841dc2a4e52cf6ffb1fa25"
 min_x = -395.78
 max_x = 143.60
 min_y = -517.04
@@ -344,6 +381,7 @@ max_y = 22.35
 [[area.maps]]
 image = "dxun__ext_jungle.webp"
 label = "Ext Jungle"
+sha256 = "9dfe4fd8f4f05a6594564754d6410ac521c350f9e1af497b493c9ceae6ff7077"
 min_x = -723.33
 max_x = -112.80
 min_y = -247.07
@@ -352,6 +390,7 @@ max_y = 363.47
 [[area.maps]]
 image = "dxun__world_map.webp"
 label = "World Map"
+sha256 = "4b087d3bd67f52642faa70b92cbeea0e80399668541f8800464897566cd68246"
 min_x = -835.38
 max_x = 764.62
 min_y = -963.45
@@ -364,6 +403,7 @@ name = "eternity_vault"
 [[area.maps]]
 image = "eternity_vault__map_eternity_vault_imp_ship.webp"
 label = "Eternity Vault Imp Ship"
+sha256 = "38b2f8429eec8da96490911b19d1433d8cd23a3cff4f763a956c1792198f6996"
 min_x = -585.29
 max_x = -495.60
 min_y = -381.80
@@ -372,6 +412,7 @@ max_y = -292.12
 [[area.maps]]
 image = "eternity_vault__map_eternity_vault_rep_ship.webp"
 label = "Eternity Vault Rep Ship"
+sha256 = "061988884420a4c81c18a97045f705464c071d80fa641c725700330e41d3b40e"
 min_x = -720.72
 max_x = -619.95
 min_y = -397.90
@@ -380,6 +421,7 @@ max_y = -297.13
 [[area.maps]]
 image = "eternity_vault__map_eternity_vault_lava_cave.webp"
 label = "Eternity Vault Lava Cave"
+sha256 = "b81498c79e59e6382fb93e756f60889c18c7542ef0fb37222b2b20c1933b573e"
 min_x = -474.07
 max_x = -100.36
 min_y = 420.12
@@ -388,6 +430,7 @@ max_y = 793.83
 [[area.maps]]
 image = "eternity_vault__map_eternity_vault_prison_block.webp"
 label = "Eternity Vault Prison Block"
+sha256 = "f101ed65dcea86e9ca8c291d5e9093baf079af46198e18fa1de624679b2132de"
 min_x = -850.98
 max_x = -433.66
 min_y = 402.84
@@ -396,6 +439,7 @@ max_y = 820.16
 [[area.maps]]
 image = "eternity_vault__map_eternity_infernal_prison.webp"
 label = "Eternity Infernal Prison"
+sha256 = "ead9f6645c9485fc58c970cb8eed3ae6248e47455944dcb3478b81244926345f"
 min_x = 458.76
 max_x = 892.57
 min_y = 472.97
@@ -404,6 +448,7 @@ max_y = 906.78
 [[area.maps]]
 image = "eternity_vault__map_eternity_vault_surface.webp"
 label = "Eternity Vault Surface"
+sha256 = "d7cc84fa7e9bc11b91c8ea518cb65e02671ac5a2e2f5bc1c2c35f689a7cf9f19"
 min_x = -896.30
 max_x = -367.18
 min_y = -33.37
@@ -412,6 +457,7 @@ max_y = 495.75
 [[area.maps]]
 image = "eternity_vault__map_eternity_vault_jungle.webp"
 label = "Eternity Vault Jungle"
+sha256 = "eee60f32c467f7823654ae24fb2630ef6a57dcaf944946c7b85e6613009b73ce"
 min_x = -113.63
 max_x = 584.66
 min_y = 339.82
@@ -420,6 +466,7 @@ max_y = 1038.11
 [[area.maps]]
 image = "eternity_vault__map_eternity_vault_world.webp"
 label = "Eternity Vault World"
+sha256 = "3ed9be4d4f75a3dfafd85a45fe760bbe5f31794cda34964662fc29c45e5f77f9"
 min_x = -1114.33
 max_x = 978.85
 min_y = -657.14
@@ -432,6 +479,7 @@ name = "explosive_conflict"
 [[area.maps]]
 image = "explosive_conflict__map_denova_processing_facility.webp"
 label = "Denova Processing Facility"
+sha256 = "a85244415dbac232e00c3d468626a4683e7cfc94c42feed5c933ce78f146598c"
 min_x = -208.45
 max_x = -82.48
 min_y = -191.28
@@ -440,6 +488,7 @@ max_y = -65.31
 [[area.maps]]
 image = "explosive_conflict__map_denova_rep_ship.webp"
 label = "Denova Rep Ship"
+sha256 = "3edb93c80a9fc2f2b1f10f478738f110481c279f42ff74228cf45d438da61a6c"
 min_x = -61.21
 max_x = 72.61
 min_y = -1690.99
@@ -448,6 +497,7 @@ max_y = -1557.18
 [[area.maps]]
 image = "explosive_conflict__map_denova_imp_ship.webp"
 label = "Denova Imp Ship"
+sha256 = "297dfa950224633eb03efa44868a86fcef70715064d477a197c41e63fe7b3a2d"
 min_x = -289.76
 max_x = -152.76
 min_y = -1731.11
@@ -456,6 +506,7 @@ max_y = -1594.11
 [[area.maps]]
 image = "explosive_conflict__map_denova_lower_excavation.webp"
 label = "Denova Lower Excavation"
+sha256 = "acd954d3aa4f562ceca387612adfddd80ede0de4f411e66ca2f0a294ed237dbc"
 min_x = 327.28
 max_x = 466.85
 min_y = -70.96
@@ -464,6 +515,7 @@ max_y = 68.61
 [[area.maps]]
 image = "explosive_conflict__map_denova_upper_excavation.webp"
 label = "Denova Upper Excavation"
+sha256 = "e5c6cd5ec2a1590329bf65b0aca616aefb1d2191d4f991514e0a7ed29e16449e"
 min_x = 344.96
 max_x = 492.95
 min_y = 384.27
@@ -472,6 +524,7 @@ max_y = 532.26
 [[area.maps]]
 image = "explosive_conflict__map_denova_baradium_mine.webp"
 label = "Denova Baradium Mine"
+sha256 = "9d421f30629d1572c6c660df7a2dc99dd3125e9b8e9606c12ec986421215129a"
 min_x = -56.40
 max_x = 130.84
 min_y = -721.01
@@ -480,6 +533,7 @@ max_y = -533.77
 [[area.maps]]
 image = "explosive_conflict__map_denova_forest.webp"
 label = "Denova Forest"
+sha256 = "395557235f9ed78a8fcf5ef8bb3c581fd99ee310e3a9c8b4d61b7aa89dd86822"
 min_x = -237.10
 max_x = 226.34
 min_y = -607.36
@@ -488,6 +542,7 @@ max_y = -143.92
 [[area.maps]]
 image = "explosive_conflict__map_denova_beach.webp"
 label = "Denova Beach"
+sha256 = "35f45de1d835388f2a8e039383e0759f62f94fcaff1732fa9871b0b6815c7b3d"
 min_x = -547.93
 max_x = 39.13
 min_y = -1134.94
@@ -496,6 +551,7 @@ max_y = -547.88
 [[area.maps]]
 image = "explosive_conflict__map_denova_battlefield.webp"
 label = "Denova Battlefield"
+sha256 = "1118661d8a910c78204be474845660e039899d1b87ff73e7a4172e60c63de8d2"
 min_x = -267.73
 max_x = 407.22
 min_y = -125.91
@@ -504,6 +560,7 @@ max_y = 549.04
 [[area.maps]]
 image = "explosive_conflict__map_denova_world.webp"
 label = "Denova World"
+sha256 = "6c7e9c363b843cc4e027ecadec727953757dda33a604aa25527a68324554637b"
 min_x = -947.31
 max_x = 823.34
 min_y = -1132.63
@@ -516,6 +573,7 @@ name = "gods_from_the_machine"
 [[area.maps]]
 image = "gods_from_the_machine__biodome_3_shaft_2.webp"
 label = "Biodome 3 Shaft 2"
+sha256 = "a1be4fadd291f50c09788da241f0b5321df591cd8321b583e24ca693c7e93ccc"
 min_x = -214.96
 max_x = -188.04
 min_y = 2586.79
@@ -524,6 +582,7 @@ max_y = 2613.71
 [[area.maps]]
 image = "gods_from_the_machine__biodome_3_shaft_3.webp"
 label = "Biodome 3 Shaft 3"
+sha256 = "320ff327189c246c476470ce30a69d99107d97c66bfd7b43acecc7ec5e91d1b4"
 min_x = -214.96
 max_x = -188.04
 min_y = 2586.79
@@ -534,6 +593,7 @@ max_z = 276.39
 [[area.maps]]
 image = "gods_from_the_machine__biodome_4_miniboss.webp"
 label = "Biodome 4 Miniboss"
+sha256 = "9eae00e05de0403b174562a8d015b8955dec3eaa6faaa6eac23974ff68efae8e"
 min_x = -661.36
 max_x = -631.67
 min_y = 2276.21
@@ -542,6 +602,7 @@ max_y = 2305.90
 [[area.maps]]
 image = "gods_from_the_machine__biodome_3_bossroom_platform.webp"
 label = "Biodome 3 Bossroom Platform"
+sha256 = "9da9657d074d8f3468b4c9c9d7919da6538a3e7a9a6868fd795390e958d01b65"
 min_x = -376.85
 max_x = -342.85
 min_y = 2583.25
@@ -550,6 +611,7 @@ max_y = 2617.25
 [[area.maps]]
 image = "gods_from_the_machine__biodome_3_shaft_1.webp"
 label = "Biodome 3 Shaft 1"
+sha256 = "6fb88ffed32f7e24439183d3a66dc5767bc21ade89656a6a043b126671911595"
 min_x = -223.63
 max_x = -187.00
 min_y = 2581.93
@@ -560,6 +622,7 @@ max_z = 238.18
 [[area.maps]]
 image = "gods_from_the_machine__forge_entrance.webp"
 label = "Forge Entrance"
+sha256 = "afc472e71516459344244891c2c976bcf0c4d5e2e01958d9a4de19bc214fd612"
 min_x = 781.39
 max_x = 849.88
 min_y = 1963.14
@@ -568,6 +631,7 @@ max_y = 2031.63
 [[area.maps]]
 image = "gods_from_the_machine__biodome_3_bossroom_exit.webp"
 label = "Biodome 3 Bossroom Exit"
+sha256 = "0bc176ddeef0550f70f5b28bfb42e99d2fda065b376d850590e67e9ea867dafb"
 min_x = -444.05
 max_x = -375.45
 min_y = 2459.66
@@ -576,6 +640,7 @@ max_y = 2528.25
 [[area.maps]]
 image = "gods_from_the_machine__biodome_4_bossroom.webp"
 label = "Biodome 4 Bossroom"
+sha256 = "d34629067c90952c7cba88b813cb595c3299259f22d4878f0e7f2a622f8b9b0e"
 min_x = -520.40
 max_x = -449.53
 min_y = 2129.84
@@ -584,6 +649,7 @@ max_y = 2200.71
 [[area.maps]]
 image = "gods_from_the_machine__biodome_2_bossroom_exit.webp"
 label = "Biodome 2 Bossroom Exit"
+sha256 = "27be36c8779eb447da9061f12d36f93e9fc1914289f60c769df9d1f0c19df192"
 min_x = 376.40
 max_x = 449.06
 min_y = 2753.86
@@ -592,6 +658,7 @@ max_y = 2826.52
 [[area.maps]]
 image = "gods_from_the_machine__forge_bossroom_exit.webp"
 label = "Forge Bossroom Exit"
+sha256 = "77695be00243c4f22873cae66eb8c39006effcf4a55f4b0986b3bdc31d07e218"
 min_x = 665.61
 max_x = 738.73
 min_y = 2307.52
@@ -600,6 +667,7 @@ max_y = 2380.64
 [[area.maps]]
 image = "gods_from_the_machine__biodome_4_bossroom_approach.webp"
 label = "Biodome 4 Bossroom Approach"
+sha256 = "9b59d3995536618eac8718982b566fb76ec508e16265e7ad4d1045d7722be86c"
 min_x = -511.67
 max_x = -431.27
 min_y = 2049.82
@@ -608,6 +676,7 @@ max_y = 2130.22
 [[area.maps]]
 image = "gods_from_the_machine__biodome_2_bossroom.webp"
 label = "Biodome 2 Bossroom"
+sha256 = "f03f785392a1371ee14d58bf5ddefb614895b10c4ce08120a2e6c1e33cdfd425"
 min_x = 439.30
 max_x = 533.40
 min_y = 2743.35
@@ -616,6 +685,7 @@ max_y = 2837.46
 [[area.maps]]
 image = "gods_from_the_machine__biodome_4_bossroom_exit.webp"
 label = "Biodome 4 Bossroom Exit"
+sha256 = "cb4d924ecd968fa0d63037687ecc803cc4684bc1dd5bf6fe87f8cbed957410be"
 min_x = -514.54
 max_x = -413.39
 min_y = 1958.25
@@ -624,6 +694,7 @@ max_y = 2059.39
 [[area.maps]]
 image = "gods_from_the_machine__biodome_4_drainage_2f.webp"
 label = "Biodome 4 Drainage 2F"
+sha256 = "09beb9ad7ca7d22914fff204f38600e41ff9d6c0ef7caa7f20755fa0c92e1e04"
 min_x = -664.52
 max_x = -545.75
 min_y = 2128.74
@@ -634,6 +705,7 @@ max_z = 245.53
 [[area.maps]]
 image = "gods_from_the_machine__biodome_4_drainage_1f.webp"
 label = "Biodome 4 Drainage 1F"
+sha256 = "4bf697b99822141e4dc2a633718d615ec6aac610b2985477c98c87740f0fc267"
 min_x = -664.52
 max_x = -545.75
 min_y = 2128.74
@@ -642,6 +714,7 @@ max_y = 2247.51
 [[area.maps]]
 image = "gods_from_the_machine__biodome_3_hallway.webp"
 label = "Biodome 3 Hallway"
+sha256 = "70b4c2c36cc693d281e95f57e8a06fa7b5f58c52b01872b8972828978a5f670c"
 min_x = -342.50
 max_x = -222.88
 min_y = 2540.44
@@ -652,6 +725,7 @@ max_z = 237.85
 [[area.maps]]
 image = "gods_from_the_machine__biodome_5_bossroom.webp"
 label = "Biodome 5 Bossroom"
+sha256 = "f8eb22d2ca64b951eed1150e432f79423cb663879255bdab4e5e811efd4825f3"
 min_x = 2.25
 max_x = 122.25
 min_y = 2201.25
@@ -662,6 +736,7 @@ max_z = 823.00
 [[area.maps]]
 image = "gods_from_the_machine__arrival.webp"
 label = "Arrival"
+sha256 = "3f02c8bedc2692fdc98459f24f8929e0b3f2e32a6edace97df22016aada1d583"
 min_x = 4.03
 max_x = 126.00
 min_y = 1517.56
@@ -670,6 +745,7 @@ max_y = 1639.53
 [[area.maps]]
 image = "gods_from_the_machine__biodome_2_hallway.webp"
 label = "Biodome 2 Hallway"
+sha256 = "c1792d6a111fe1bd39e40d2478fcc1b4f7795b0a27c80a16157dd5e9639ba491"
 min_x = 379.73
 max_x = 510.16
 min_y = 2619.10
@@ -678,6 +754,7 @@ max_y = 2749.53
 [[area.maps]]
 image = "gods_from_the_machine__biodome_3_bossroom.webp"
 label = "Biodome 3 Bossroom"
+sha256 = "44be08218bf4e7654533372f65e2c9ac5dc7d23200337d7807b9088f55f0afb4"
 min_x = -487.00
 max_x = -341.98
 min_y = 2527.99
@@ -686,6 +763,7 @@ max_y = 2673.01
 [[area.maps]]
 image = "gods_from_the_machine__forge_bossroom.webp"
 label = "Forge Bossroom"
+sha256 = "172f5ecdde2f4390dd685a80de3951549b021965ab624bef5ddf04b04e5f81bd"
 min_x = 728.27
 max_x = 883.73
 min_y = 2267.27
@@ -694,6 +772,7 @@ max_y = 2422.73
 [[area.maps]]
 image = "gods_from_the_machine__biodome_4_swamp_1f.webp"
 label = "Biodome 4 Swamp 1F"
+sha256 = "8607c728845422a8368bd72f9e6c5a91f70f6229ef69e27aeb60185ecb5a279e"
 min_x = -700.26
 max_x = -538.12
 min_y = 2168.45
@@ -702,6 +781,7 @@ max_y = 2330.59
 [[area.maps]]
 image = "gods_from_the_machine__biodome_4_swamp_2f.webp"
 label = "Biodome 4 Swamp 2F"
+sha256 = "c1e9c49f4272af533473533f0ef0f8e23571f2fb026d0365d6fb96537fd09e2c"
 min_x = -700.26
 max_x = -538.12
 min_y = 2168.45
@@ -710,6 +790,7 @@ max_y = 2330.59
 [[area.maps]]
 image = "gods_from_the_machine__biodome_4_entry.webp"
 label = "Biodome 4 Entry"
+sha256 = "7b11a90ded04893da4b44b0a03a20bd354224755200ccf66900be948b4f88cd1"
 min_x = -836.60
 max_x = -657.46
 min_y = 2106.51
@@ -718,6 +799,7 @@ max_y = 2285.65
 [[area.maps]]
 image = "gods_from_the_machine__biodome_4_water_processing_1f.webp"
 label = "Biodome 4 Water Processing 1F"
+sha256 = "5cfcb830c74daebfbe691eeff7e906ba98ab4c51980cae0c5bf498dd602d38a6"
 min_x = -702.49
 max_x = -508.91
 min_y = 1971.03
@@ -728,6 +810,7 @@ max_z = 212.96
 [[area.maps]]
 image = "gods_from_the_machine__biodome_4_water_processing_2f.webp"
 label = "Biodome 4 Water Processing 2F"
+sha256 = "71f01a417c0dcd02222be3344e9cebdb5cd3eb35449bb0ea52d5c5d722cd338c"
 min_x = -702.49
 max_x = -508.91
 min_y = 1971.03
@@ -736,6 +819,7 @@ max_y = 2164.61
 [[area.maps]]
 image = "gods_from_the_machine__biodome_4_water_processing_3f.webp"
 label = "Biodome 4 Water Processing 3F"
+sha256 = "84b0a13539bd800bd67538595a73ea4cfbe7f78759b6770744a7695663613536"
 min_x = -702.49
 max_x = -508.91
 min_y = 1971.03
@@ -746,6 +830,7 @@ max_z = 267.77
 [[area.maps]]
 image = "gods_from_the_machine__biodome_3_approach.webp"
 label = "Biodome 3 Approach"
+sha256 = "134391e5978179e5c271de55afc9fecce6b6e8c6828286937d4848427e0fdb7d"
 min_x = -277.73
 max_x = -59.75
 min_y = 2455.22
@@ -754,6 +839,7 @@ max_y = 2673.19
 [[area.maps]]
 image = "gods_from_the_machine__forge_approach.webp"
 label = "Forge Approach"
+sha256 = "e834c711987322f6f3eb1b9a5b24e39f61e9a92ab56d9256bb4330678bc4527b"
 min_x = 703.72
 max_x = 927.07
 min_y = 1808.62
@@ -762,6 +848,7 @@ max_y = 2031.98
 [[area.maps]]
 image = "gods_from_the_machine__biodome_2_approach.webp"
 label = "Biodome 2 Approach"
+sha256 = "4e834f702820b6d8f408c7a955ec9c32cd8e679bca80853260cf4b7bdb59f80b"
 min_x = 361.59
 max_x = 605.14
 min_y = 2386.81
@@ -770,6 +857,7 @@ max_y = 2630.35
 [[area.maps]]
 image = "gods_from_the_machine__forge_hallway.webp"
 label = "Forge Hallway"
+sha256 = "0725b2b35fb59ba0c739588c9ea581adadb76b0eb63655511acdc32df73ac65e"
 min_x = 669.55
 max_x = 943.87
 min_y = 2001.41
@@ -778,6 +866,7 @@ max_y = 2275.73
 [[area.maps]]
 image = "gods_from_the_machine__biodome_5_entry_complex.webp"
 label = "Biodome 5 Entry Complex"
+sha256 = "426ac25ea5eb37cb292be8a9d0c15d00a9e9d28fc20a75ffd7ae49a303b363c9"
 min_x = -109.76
 max_x = 182.68
 min_y = 2087.79
@@ -786,6 +875,7 @@ max_y = 2380.23
 [[area.maps]]
 image = "gods_from_the_machine__world_map.webp"
 label = "World Map"
+sha256 = "bc85d9f2fd66e1f4193a552c53bae18053822bc4067d5049c289753523b7bd62"
 min_x = -1279.25
 max_x = 1782.12
 min_y = 602.16
@@ -798,6 +888,7 @@ name = "hive_of_the_mountain_queen"
 [[area.maps]]
 image = "hive_of_the_mountain_queen__recovery_bypass.webp"
 label = "Recovery Bypass"
+sha256 = "85a830623966a7c29ad3dcabb508369371f766764a1bab240863a642dde70bb4"
 min_x = -15.63
 max_x = 43.16
 min_y = 42.84
@@ -808,6 +899,7 @@ max_z = 160.49
 [[area.maps]]
 image = "hive_of_the_mountain_queen__queen_lair.webp"
 label = "Queen Lair"
+sha256 = "af1729b9c1fd18ec300c8af222672ba7f8d3586bb1592875730aba43e34087a8"
 min_x = -60.00
 max_x = 60.00
 min_y = -60.00
@@ -816,6 +908,7 @@ max_y = 60.00
 [[area.maps]]
 image = "hive_of_the_mountain_queen__entrance_ruins.webp"
 label = "Entrance Ruins"
+sha256 = "91e45f9a4d0d3089bf9fb024a09ec87ebdde4880082adb7b1f2772d1d298c7e0"
 min_x = 7.68
 max_x = 137.50
 min_y = 95.84
@@ -824,6 +917,7 @@ max_y = 225.66
 [[area.maps]]
 image = "hive_of_the_mountain_queen__hive_lower_area.webp"
 label = "Hive Lower Area"
+sha256 = "b8f0c6d59f2b04d609dd57d136083711adbf36e24789430c36125927a671cbbc"
 min_x = -195.24
 max_x = 7.53
 min_y = -43.71
@@ -832,6 +926,7 @@ max_y = 159.05
 [[area.maps]]
 image = "hive_of_the_mountain_queen__hive_vista_chamber.webp"
 label = "Hive Vista Chamber"
+sha256 = "32389cb9c372f2247d4342163a0e543492910addd95d27e1c73e8c8867b0fc62"
 min_x = -220.74
 max_x = 12.87
 min_y = 40.78
@@ -840,6 +935,7 @@ max_y = 274.39
 [[area.maps]]
 image = "hive_of_the_mountain_queen__world_map.webp"
 label = "World Map"
+sha256 = "b86a76aaa4d51945ddd010e32ce95b860ba901319304c79f2e5c52cec4cc5089"
 min_x = -255.84
 max_x = 157.90
 min_y = -133.15
@@ -852,6 +948,7 @@ name = "karaggas_palace"
 [[area.maps]]
 image = "karaggas_palace__map_huttpalace_hangar_republic.webp"
 label = "Huttpalace Hangar Republic"
+sha256 = "2bfc70c68b167c6d9967effad344c9cba379ded4c559dc828716081daf2c97b4"
 min_x = -5.11
 max_x = 88.95
 min_y = -2047.22
@@ -860,6 +957,7 @@ max_y = -1953.16
 [[area.maps]]
 image = "karaggas_palace__map_huttpalace_hangar_imperial.webp"
 label = "Huttpalace Hangar Imperial"
+sha256 = "2aa8ae9819371e3d73b5999d6ec5605cdc10dce570c396ae526db26da82f4b37"
 min_x = 2.06
 max_x = 100.75
 min_y = -46.82
@@ -868,6 +966,7 @@ max_y = 51.87
 [[area.maps]]
 image = "karaggas_palace__map_huttpalace_interior_north.webp"
 label = "Huttpalace Interior North"
+sha256 = "a99e10e7af89c277f9b46d6ec7b1bd5738d5de0615ed49119d3edf11542dfae4"
 min_x = -277.12
 max_x = -159.61
 min_y = -121.37
@@ -876,6 +975,7 @@ max_y = -3.86
 [[area.maps]]
 image = "karaggas_palace__map_huttpalace_interior_south.webp"
 label = "Huttpalace Interior South"
+sha256 = "243f3fbc1cfa26182d9a413c5389b8f76604998be9c566664b6ba4df77bacbe6"
 min_x = -200.57
 max_x = -79.23
 min_y = 22.70
@@ -884,6 +984,7 @@ max_y = 144.04
 [[area.maps]]
 image = "karaggas_palace__map_huttpalace_rancor.webp"
 label = "Huttpalace Rancor"
+sha256 = "51cb5a6c30f6a7dc55db0bb87bfe0bf9ea44f5ee5d8b86e57f5bce25aa904275"
 min_x = -207.56
 max_x = -71.68
 min_y = -45.88
@@ -892,6 +993,7 @@ max_y = 90.00
 [[area.maps]]
 image = "karaggas_palace__map_huttpalace_factory.webp"
 label = "Huttpalace Factory"
+sha256 = "91cc7cf70aaf6b0e4d903c45d5aae58d1a00c9b19058beb8de04ca1b4434c6c6"
 min_x = -967.19
 max_x = -781.14
 min_y = -61.01
@@ -900,6 +1002,7 @@ max_y = 125.04
 [[area.maps]]
 image = "karaggas_palace__map_huttpalace_interior.webp"
 label = "Huttpalace Interior"
+sha256 = "132e3dcec6ef504578e59099ddfe84f1b0ce3ca7adde6254d7a75d0483b50a69"
 min_x = -206.55
 max_x = -15.26
 min_y = -95.61
@@ -908,6 +1011,7 @@ max_y = 95.68
 [[area.maps]]
 image = "karaggas_palace__map_huttpalace_sewers.webp"
 label = "Huttpalace Sewers"
+sha256 = "1e8261b40799e5017a8043d6c8f6fabfd8c2e7423770a6ba6515ecfe0a41b7f3"
 min_x = -470.96
 max_x = -257.36
 min_y = -135.03
@@ -916,6 +1020,7 @@ max_y = 78.57
 [[area.maps]]
 image = "karaggas_palace__map_huttpalace_factory_roof.webp"
 label = "Huttpalace Factory Roof"
+sha256 = "6e8148a39ced14d662e2f825fbed8f1b4448d61bdcd788f486f97ef40dcfc3e1"
 min_x = -1292.28
 max_x = -966.95
 min_y = -158.03
@@ -924,6 +1029,7 @@ max_y = 167.30
 [[area.maps]]
 image = "karaggas_palace__map_huttpalace_swamp.webp"
 label = "Huttpalace Swamp"
+sha256 = "9842a6ade55a47fccd991cf2ef187758153dcf8b73790a1f999f5d55855ac022"
 min_x = -788.20
 max_x = -451.69
 min_y = -125.58
@@ -932,6 +1038,7 @@ max_y = 210.93
 [[area.maps]]
 image = "karaggas_palace__map_huttpalace_exterior.webp"
 label = "Huttpalace Exterior"
+sha256 = "5d17b112763d73772db1a932965f59d0c09ef5ce956a310fac50885dbf81cbc2"
 min_x = -141.71
 max_x = 197.06
 min_y = -164.52
@@ -940,6 +1047,7 @@ max_y = 174.25
 [[area.maps]]
 image = "karaggas_palace__map_huttpalace_world.webp"
 label = "Huttpalace World"
+sha256 = "eef421f17b742956b0c77dcea574174df770dd4035db3ac3ab6fb104c3b5693c"
 min_x = -1326.01
 max_x = 188.80
 min_y = -735.18
@@ -952,6 +1060,7 @@ name = "monolith"
 [[area.maps]]
 image = "monolith__map1.webp"
 label = "1"
+sha256 = "b464cef0b9334528c107732e9f5019a9db1c7df7af1d67b6915b8cecf73b3f0c"
 min_x = 824.63
 max_x = 1037.67
 min_y = -221.63
@@ -960,6 +1069,7 @@ max_y = -8.58
 [[area.maps]]
 image = "monolith__world_map.webp"
 label = "World Map"
+sha256 = "b464cef0b9334528c107732e9f5019a9db1c7df7af1d67b6915b8cecf73b3f0c"
 min_x = 824.63
 max_x = 1037.67
 min_y = -221.63
@@ -972,6 +1082,7 @@ name = "propagator_core"
 [[area.maps]]
 image = "propagator_core__snow_field.webp"
 label = "Snow Field"
+sha256 = "f1e8067c01bc3f5df35332bbdccb99ef190430f3898409d8d2b7304fd971b199"
 min_x = -215.77
 max_x = 26.73
 min_y = 133.86
@@ -980,6 +1091,7 @@ max_y = 376.36
 [[area.maps]]
 image = "propagator_core__hangar.webp"
 label = "Hangar"
+sha256 = "0e2440b60521da19f2cdc63258cee0aeb7aa3d591b0778754501b7b7099bd7c0"
 min_x = -115.81
 max_x = 138.84
 min_y = -95.31
@@ -988,6 +1100,7 @@ max_y = 159.35
 [[area.maps]]
 image = "propagator_core__boss_area.webp"
 label = "Boss Area"
+sha256 = "97b7fe5bec54363f1cb8e9342a101bcb1cf962967945bc01fff7c207c7a9f115"
 min_x = -354.80
 max_x = -67.41
 min_y = 305.42
@@ -996,6 +1109,7 @@ max_y = 592.81
 [[area.maps]]
 image = "propagator_core__world_map.webp"
 label = "World Map"
+sha256 = "8dd009bdf9e46cf73497f2b8e3c16537ae80786e6d570460d8ca094df0364e3a"
 min_x = -541.22
 max_x = 513.81
 min_y = -323.22
@@ -1008,6 +1122,7 @@ name = "r4_anomaly"
 [[area.maps]]
 image = "r4_anomaly__boss2_stair.webp"
 label = "Boss2 Stair"
+sha256 = "4ed3111f02fdc9404c18776a3fccaae8801746bd696f0abb5ef8698f9cb3989f"
 min_x = -117.21
 max_x = -98.76
 min_y = 154.79
@@ -1016,6 +1131,7 @@ max_y = 173.24
 [[area.maps]]
 image = "r4_anomaly__server_drop_room.webp"
 label = "Server Drop Room"
+sha256 = "2f3a01fba9fe9d87dbba4761bff6dd5342f457c6eb314aba8ad05903f806e499"
 min_x = 111.25
 max_x = 145.65
 min_y = -1.48
@@ -1024,6 +1140,7 @@ max_y = 32.91
 [[area.maps]]
 image = "r4_anomaly__boss2_arena.webp"
 label = "Boss2 Arena"
+sha256 = "2ac229de441a368b5a5adb871826f9f06c4da8a1fefe8541da64c10f1938c272"
 min_x = -191.48
 max_x = -98.96
 min_y = 132.43
@@ -1034,6 +1151,7 @@ max_z = 366.79
 [[area.maps]]
 image = "r4_anomaly__sith_office.webp"
 label = "Sith Office"
+sha256 = "30552ca988796f7a355e8372ea615bcc7312210de6bf25a7cc61107edb717ed3"
 min_x = -126.85
 max_x = 7.10
 min_y = 125.54
@@ -1044,6 +1162,7 @@ max_z = 353.72
 [[area.maps]]
 image = "r4_anomaly__landing_room.webp"
 label = "Landing Room"
+sha256 = "15718f22c482d85d32d1368658ec6eaf509771a79df94904809531049b47b3a9"
 min_x = 228.46
 max_x = 381.77
 min_y = -113.48
@@ -1054,6 +1173,7 @@ max_z = 448.11
 [[area.maps]]
 image = "r4_anomaly__creep_room.webp"
 label = "Creep Room"
+sha256 = "21f588b190945a28f4aaed92700b75ba303dcdc9035bde69176c6fe3dfb160af"
 min_x = 183.12
 max_x = 339.72
 min_y = -184.18
@@ -1064,6 +1184,7 @@ max_z = -218.37
 [[area.maps]]
 image = "r4_anomaly__shaft_access_tunnel.webp"
 label = "Shaft Access Tunnel"
+sha256 = "3522d8ca5dcebba7f61e02f2a3bba998c770df72159e4c2f0b86298664b9c51b"
 min_x = 108.76
 max_x = 276.59
 min_y = -68.32
@@ -1074,6 +1195,7 @@ max_z = 422.97
 [[area.maps]]
 image = "r4_anomaly__lower_storage_area.webp"
 label = "Lower Storage Area"
+sha256 = "f2dbd318ee519caf86f66ee7283caf59e4ade15e951a66f70c815ddb297b1f47"
 min_x = -141.10
 max_x = 67.91
 min_y = 58.67
@@ -1084,6 +1206,7 @@ max_z = 403.71
 [[area.maps]]
 image = "r4_anomaly__main_shaft.webp"
 label = "Main Shaft"
+sha256 = "cca8ce05d1a74c0fa73d37a8963a96231a841018a39de2d37d3fca0f9ea8f970"
 min_x = -99.51
 max_x = 114.05
 min_y = -111.84
@@ -1094,6 +1217,7 @@ max_z = 461.19
 [[area.maps]]
 image = "r4_anomaly__rail_end.webp"
 label = "Rail End"
+sha256 = "19efc143251871b3721348e68c251b908177d334877727db0967a31f5d08bed0"
 min_x = 61.16
 max_x = 282.88
 min_y = 292.26
@@ -1102,6 +1226,7 @@ max_y = 513.97
 [[area.maps]]
 image = "r4_anomaly__fire_hallway.webp"
 label = "Fire Hallway"
+sha256 = "94d86214c5100f475811451af57f5c5f22ee19f20ae793f0709c92f389bf76db"
 min_x = -285.56
 max_x = -62.29
 min_y = -212.78
@@ -1112,6 +1237,7 @@ max_z = 452.96
 [[area.maps]]
 image = "r4_anomaly__upper_storage_area.webp"
 label = "Upper Storage Area"
+sha256 = "6bddc6ef82bd6c4231e21fe9e0588091c162ee7da96271b189b709fde38a560f"
 min_x = -305.41
 max_x = -76.25
 min_y = -115.38
@@ -1122,6 +1248,7 @@ max_z = 448.42
 [[area.maps]]
 image = "r4_anomaly__descent_shaft.webp"
 label = "Descent Shaft"
+sha256 = "6840789683102bf2303ae97a7e6e619da05ab2097f12cb97c26f1cbfc8a5be58"
 min_x = -147.51
 max_x = 104.46
 min_y = -135.85
@@ -1132,6 +1259,7 @@ max_z = -115.26
 [[area.maps]]
 image = "r4_anomaly__creep_hallway.webp"
 label = "Creep Hallway"
+sha256 = "3b2230bd6b63d8a5fd5c4d91e05fee615cf7299dd65f84105a138cb85307be16"
 min_x = 55.18
 max_x = 377.50
 min_y = -29.49
@@ -1140,6 +1268,7 @@ max_y = 292.83
 [[area.maps]]
 image = "r4_anomaly__upper_rail_line_tunnel.webp"
 label = "Upper Rail Line Tunnel"
+sha256 = "9824925d18abc2e1dd5108bf260f336dd8097f0576266d81b447bbb91a3a9878"
 min_x = -285.56
 max_x = 40.96
 min_y = 115.46
@@ -1150,6 +1279,7 @@ max_z = 366.76
 [[area.maps]]
 image = "r4_anomaly__lower_rail_line_tunnel.webp"
 label = "Lower Rail Line Tunnel"
+sha256 = "41e523d4a0b6079f555c3ecccaecff5d08ab40672e14ee7754a19682672c0f26"
 min_x = -476.35
 max_x = 700.44
 min_y = -306.66
@@ -1158,6 +1288,7 @@ max_y = 870.13
 [[area.maps]]
 image = "r4_anomaly__world_map.webp"
 label = "World Map"
+sha256 = "a05c9565b19328b5a787c2ef3c831974472ca9f0bef0fabfdd8352ed2a004cdf"
 min_x = -828.59
 max_x = 976.52
 min_y = -744.40
@@ -1170,6 +1301,7 @@ name = "scum_and_villainy"
 [[area.maps]]
 image = "scum_and_villainy__map_city_warehouse.webp"
 label = "City Warehouse"
+sha256 = "abb46006b33c8802c3c0bb8e8c716894c54bb751d534f37bbb2b2f2b4784bd05"
 min_x = -153.84
 max_x = -41.93
 min_y = -196.52
@@ -1178,6 +1310,7 @@ max_y = -84.60
 [[area.maps]]
 image = "scum_and_villainy__map_spaceport2.webp"
 label = "Spaceport2"
+sha256 = "3f7d900d596bad7a4396be727f3f7a0d2cbec1c5c30b36d1efaa15b55231cad8"
 min_x = -150.56
 max_x = 35.20
 min_y = -517.06
@@ -1186,6 +1319,7 @@ max_y = -331.31
 [[area.maps]]
 image = "scum_and_villainy__map_dunes_cave.webp"
 label = "Dunes Cave"
+sha256 = "2f0c8e8962f2a6733d5bf2a83a7866afdb6f32ccfd81a64b1d8f899cbf8772bf"
 min_x = 90.82
 max_x = 299.08
 min_y = -77.99
@@ -1194,6 +1328,7 @@ max_y = 130.27
 [[area.maps]]
 image = "scum_and_villainy__map_spaceport_access_tunnels.webp"
 label = "Spaceport Access Tunnels"
+sha256 = "54970b1e54430bf8bc6a7926262eaeea0cdc7b9463aaff804a21c53f7b066605"
 min_x = -918.60
 max_x = -635.77
 min_y = -309.93
@@ -1202,6 +1337,7 @@ max_y = -27.10
 [[area.maps]]
 image = "scum_and_villainy__map_darvannis_arena.webp"
 label = "Darvannis Arena"
+sha256 = "203a6b9640c68c1a80fe3044dc8f1a99b1f6ccb9eba3479266188bfe846c1221"
 min_x = -256.41
 max_x = 174.39
 min_y = 50.87
@@ -1210,6 +1346,7 @@ max_y = 481.68
 [[area.maps]]
 image = "scum_and_villainy__map_under_cave02.webp"
 label = "Under Cave02"
+sha256 = "7bc9cb661242146f3a3cfdb46319cc01196f9fc551c0f256a21ae17803200085"
 min_x = -1203.70
 max_x = -721.64
 min_y = -27.36
@@ -1218,6 +1355,7 @@ max_y = 454.70
 [[area.maps]]
 image = "scum_and_villainy__map_city.webp"
 label = "City"
+sha256 = "51ccc2d4f4fe45a2416852219d0d4611f782a15d9b96a4be78c48c7d26faa68c"
 min_x = -630.65
 max_x = 353.90
 min_y = -642.32
@@ -1226,6 +1364,7 @@ max_y = 342.23
 [[area.maps]]
 image = "scum_and_villainy__map_dunes.webp"
 label = "Dunes"
+sha256 = "d07d543008b28753a42b953c59bfb4e737cf3bbbac4191947b73d212b24e016b"
 min_x = 31.64
 max_x = 1083.67
 min_y = -311.76
@@ -1234,6 +1373,7 @@ max_y = 740.27
 [[area.maps]]
 image = "scum_and_villainy__map_world.webp"
 label = "World"
+sha256 = "e117839a98b48ffe49289e5a4a2ad196c1c9661c4a65ba951bd1fac236308f97"
 min_x = -1247.99
 max_x = 1008.63
 min_y = -1153.90
@@ -1246,6 +1386,7 @@ name = "temple_of_sacrifice"
 [[area.maps]]
 image = "temple_of_sacrifice__bunker_interior.webp"
 label = "Bunker Interior"
+sha256 = "6107374f04acda4b228a5f9337842bc38bc36a06340d15ef667cb3ed6558a572"
 min_x = -48.11
 max_x = 21.24
 min_y = -117.81
@@ -1254,6 +1395,7 @@ max_y = -48.45
 [[area.maps]]
 image = "temple_of_sacrifice__revan_boss_lvl_2.webp"
 label = "Revan Boss Lvl 2"
+sha256 = "aad82f9c1c093319c0322781bb0eb31d3bf2a7646f2c0c2c5239110ed47777b1"
 min_x = 412.70
 max_x = 530.41
 min_y = 1017.55
@@ -1262,6 +1404,7 @@ max_y = 1135.26
 [[area.maps]]
 image = "temple_of_sacrifice__revan_boss_lvl_3.webp"
 label = "Revan Boss Lvl 3"
+sha256 = "e920e1aa43787c82b91626a7903957becb7749c0603d2547c393b99b56c04a80"
 min_x = 404.83
 max_x = 535.49
 min_y = 1010.85
@@ -1272,6 +1415,7 @@ max_z = 346.84
 [[area.maps]]
 image = "temple_of_sacrifice__exterior_forest_2.webp"
 label = "Exterior Forest 2"
+sha256 = "7539fcb3502f16d430caeb5888c711335d0c3085319f9e53d508e7ed4fbdb9f2"
 min_x = -68.94
 max_x = 129.57
 min_y = -269.74
@@ -1280,6 +1424,7 @@ max_y = -71.23
 [[area.maps]]
 image = "temple_of_sacrifice__revan_boss.webp"
 label = "Revan Boss"
+sha256 = "896736daf39c1c23dd67bb5a74058cd21f838e3ce1034663e249a1d60e47bae2"
 min_x = 332.25
 max_x = 533.65
 min_y = 975.49
@@ -1290,6 +1435,7 @@ max_z = 293.53
 [[area.maps]]
 image = "temple_of_sacrifice__temple_interior.webp"
 label = "Temple Interior"
+sha256 = "bfb9c6a254f6f4d2836571dc41f7293ccc8bea8dbd7e816dc4412da0815f3a1f"
 min_x = 288.59
 max_x = 556.13
 min_y = 187.23
@@ -1298,6 +1444,7 @@ max_y = 454.77
 [[area.maps]]
 image = "temple_of_sacrifice__entrance_hall.webp"
 label = "Entrance Hall"
+sha256 = "6157a2c715e412af444706b49fd1d2a10d613a06899495d138c1f0bc4b98f871"
 min_x = -605.50
 max_x = -314.18
 min_y = -152.43
@@ -1306,6 +1453,7 @@ max_y = 138.90
 [[area.maps]]
 image = "temple_of_sacrifice__exterior_forest.webp"
 label = "Exterior Forest"
+sha256 = "44efbcbb9981b8ba52be362eff00777169149f90b9c05a7b7f73c7dde1df87a8"
 min_x = -317.61
 max_x = 65.58
 min_y = -105.74
@@ -1314,6 +1462,7 @@ max_y = 277.45
 [[area.maps]]
 image = "temple_of_sacrifice__interior_cave.webp"
 label = "Interior Cave"
+sha256 = "1f594e8e7c26bca682168d23aa1c23a9afeb301c2b946f902a334b1f2546fda7"
 min_x = -31.44
 max_x = 390.39
 min_y = -135.10
@@ -1322,6 +1471,7 @@ max_y = 286.72
 [[area.maps]]
 image = "temple_of_sacrifice__world_map.webp"
 label = "World Map"
+sha256 = "d9bd7ff42ea34fa3eabaf2b1bbd780e4d9170d4eb818df3e186618966f8e8d67"
 min_x = -812.47
 max_x = 846.08
 min_y = -819.56
@@ -1334,6 +1484,7 @@ name = "terror_from_beyond"
 [[area.maps]]
 image = "terror_from_beyond__map_asation_temple_hiddenroom.webp"
 label = "Asation Temple Hiddenroom"
+sha256 = "70012c0247c22f0fe5d3e78dd3d8a418a370bb8400c1712579c58d312b870424"
 min_x = -632.06
 max_x = -584.72
 min_y = 933.94
@@ -1342,6 +1493,7 @@ max_y = 981.28
 [[area.maps]]
 image = "terror_from_beyond__map_asation_caves.webp"
 label = "Asation Caves"
+sha256 = "7899394aade8487377cd324330be6581bac87d7d4e71d76101fd5d6c935da85c"
 min_x = -443.29
 max_x = -254.94
 min_y = -1.91
@@ -1350,6 +1502,7 @@ max_y = 186.44
 [[area.maps]]
 image = "terror_from_beyond__map_asation_facility_taxi.webp"
 label = "Asation Facility Taxi"
+sha256 = "4495c4030274f43b5a3b1d9cd289ec6ecad0e02b5d9e4c9ac2b1f43c026f431b"
 min_x = -184.41
 max_x = 14.84
 min_y = -209.02
@@ -1358,6 +1511,7 @@ max_y = -9.77
 [[area.maps]]
 image = "terror_from_beyond__map_asation_hypergate.webp"
 label = "Asation Hypergate"
+sha256 = "c7589fd1c9bae5c0b770ea7ce18631598698036120849d5ecf24b9b4d32593e4"
 min_x = 243.92
 max_x = 481.86
 min_y = 663.02
@@ -1366,6 +1520,7 @@ max_y = 900.96
 [[area.maps]]
 image = "terror_from_beyond__map_asation_temple.webp"
 label = "Asation Temple"
+sha256 = "57c5aa8814a9596e5852e48d314ffdf5bfbc52b655674e16cf4dfbc597fa6b2e"
 min_x = -649.54
 max_x = -264.98
 min_y = 590.94
@@ -1374,6 +1529,7 @@ max_y = 975.49
 [[area.maps]]
 image = "terror_from_beyond__map_asation_facility_interior.webp"
 label = "Asation Facility Interior"
+sha256 = "28ef5c7215f6821e06b10f4f2633f51d856ad5270bcd165b20e879d7663de7a2"
 min_x = -210.07
 max_x = 227.96
 min_y = -483.04
@@ -1382,6 +1538,7 @@ max_y = -45.01
 [[area.maps]]
 image = "terror_from_beyond__map_asation_facility.webp"
 label = "Asation Facility"
+sha256 = "3ee6448047f4ec2dcb275e6feb4fca8fbd819450948ad89262cb482ac89712d4"
 min_x = -312.91
 max_x = 230.83
 min_y = -736.65
@@ -1390,6 +1547,7 @@ max_y = -192.92
 [[area.maps]]
 image = "terror_from_beyond__map_asation_ruins.webp"
 label = "Asation Ruins"
+sha256 = "978c67695b8f7e8c552d5d88d875644f79329c0f0958b69cf9a43d2f976fd5c6"
 min_x = -965.70
 max_x = -266.04
 min_y = -54.63
@@ -1398,6 +1556,7 @@ max_y = 645.03
 [[area.maps]]
 image = "terror_from_beyond__map_asation_marsh.webp"
 label = "Asation Marsh"
+sha256 = "d34e3034e04b6307491773900f0981e5f5147b50beb7f1e3889c4c3143eb2e7e"
 min_x = -477.90
 max_x = 625.60
 min_y = -58.62
@@ -1406,6 +1565,7 @@ max_y = 1044.88
 [[area.maps]]
 image = "terror_from_beyond__map_asation_world.webp"
 label = "Asation World"
+sha256 = "7d6a73eee16b15ed1c7cbf9d25433f28a1cb7889b870ff6ad67bb94910de36fb"
 min_x = -1150.99
 max_x = 759.27
 min_y = -861.98
@@ -1418,6 +1578,7 @@ name = "the_dread_fortress"
 [[area.maps]]
 image = "the_dread_fortress__map_silo_approach.webp"
 label = "Silo Approach"
+sha256 = "859174213f485285efaefbe773321b8fbb65a56892fff0187048f99c20b6c726"
 min_x = 45.98
 max_x = 172.03
 min_y = -665.23
@@ -1426,6 +1587,7 @@ max_y = -539.19
 [[area.maps]]
 image = "the_dread_fortress__map_silo.webp"
 label = "Silo"
+sha256 = "7d84d274bf0204fa65f20ad1cec9c4214a379b72ec11bbc41395f9f055d7d9ce"
 min_x = -86.06
 max_x = 46.39
 min_y = -685.43
@@ -1434,6 +1596,7 @@ max_y = -552.97
 [[area.maps]]
 image = "the_dread_fortress__map_brontes.webp"
 label = "Brontes"
+sha256 = "bdb8ddcec87c134d9e3b7b76f1db5dc08820d42fb51c05c29880b135e2ec42fd"
 min_x = -86.03
 max_x = 51.92
 min_y = -857.84
@@ -1442,6 +1605,7 @@ max_y = -719.90
 [[area.maps]]
 image = "the_dread_fortress__map_nefra.webp"
 label = "Nefra"
+sha256 = "5889af4b168bc7ff92b39d553bf7fedb22ce631830e2694bd75f6866a7945d97"
 min_x = -72.98
 max_x = 72.45
 min_y = -46.33
@@ -1450,6 +1614,7 @@ max_y = 99.10
 [[area.maps]]
 image = "the_dread_fortress__map_grobthok.webp"
 label = "Grobthok"
+sha256 = "fa2b24606956a838d22ec09e260006fed802bfa7afc8e17cde187384cc591e7d"
 min_x = 78.22
 max_x = 237.23
 min_y = -617.70
@@ -1458,6 +1623,7 @@ max_y = -458.68
 [[area.maps]]
 image = "the_dread_fortress__map_nefra_approach.webp"
 label = "Nefra Approach"
+sha256 = "6137eb6a1c75138afd4e61f9465a77f21ac0f24fe436f0b9ee0ab1d4c7e0c507"
 min_x = -84.04
 max_x = 82.55
 min_y = 94.95
@@ -1466,6 +1632,7 @@ max_y = 261.54
 [[area.maps]]
 image = "the_dread_fortress__map_hands.webp"
 label = "Hands"
+sha256 = "42500fcbf959928ec66479b741d7dcfb91ff51ea91f65c90539726d6efa6fa7b"
 min_x = -274.38
 max_x = -54.54
 min_y = -825.03
@@ -1474,6 +1641,7 @@ max_y = -605.19
 [[area.maps]]
 image = "the_dread_fortress__map_gatekeeper_antichamber.webp"
 label = "Gatekeeper Antichamber"
+sha256 = "402bf6fcbbb539dbc3c2e67d396ec25bb9971cbe20b193a2ab9f6f0c5ee2133c"
 min_x = -26.02
 max_x = 197.50
 min_y = -524.61
@@ -1482,6 +1650,7 @@ max_y = -301.09
 [[area.maps]]
 image = "the_dread_fortress__map_gatekeeper.webp"
 label = "Gatekeeper"
+sha256 = "9450cf37f50f68674e1a4e0a3db0d501afb18516cccba8281ec6159d343058ba"
 min_x = -150.78
 max_x = 154.51
 min_y = -350.92
@@ -1490,6 +1659,7 @@ max_y = -45.63
 [[area.maps]]
 image = "the_dread_fortress__world_map.webp"
 label = "World Map"
+sha256 = "e1c4a70dcda894dd741dd3aa5b1d05b439fef8867760c96b50106744e5f1a567"
 min_x = -692.86
 max_x = 679.78
 min_y = -1007.76
@@ -1502,6 +1672,7 @@ name = "the_dread_palace"
 [[area.maps]]
 image = "the_dread_palace__map_room1.webp"
 label = "Room1"
+sha256 = "f2ac7be8c087a7e3f6ac353b698b11772b64477be8981fc1c0aaaf20ab87dc59"
 min_x = 131.19
 max_x = 203.29
 min_y = -155.87
@@ -1510,6 +1681,7 @@ max_y = -83.76
 [[area.maps]]
 image = "the_dread_palace__map_room4.webp"
 label = "Room4"
+sha256 = "bf71f4bb6de74ae2cc25ba3cf66b1a24d400d5a7e07920faf62eb570bbbeb6a3"
 min_x = -188.24
 max_x = -115.95
 min_y = -124.14
@@ -1518,6 +1690,7 @@ max_y = -51.85
 [[area.maps]]
 image = "the_dread_palace__map_room3.webp"
 label = "Room3"
+sha256 = "7803ef79a546b06fdffe596c1791b1fb78cc9f9353bb0a033405e689c651bf51"
 min_x = -201.45
 max_x = -125.55
 min_y = -317.79
@@ -1526,6 +1699,7 @@ max_y = -241.89
 [[area.maps]]
 image = "the_dread_palace__map_hall4.webp"
 label = "Hall4"
+sha256 = "5268d17c1974f31a1677121d2fd905c0aa88d25c386560a8f46066a6bbecaf53"
 min_x = -123.74
 max_x = -39.81
 min_y = -161.87
@@ -1534,6 +1708,7 @@ max_y = -77.95
 [[area.maps]]
 image = "the_dread_palace__map_hall3.webp"
 label = "Hall3"
+sha256 = "21e2ae8ded52847f99f89eb5bf554cf49fc794fd218bcc84a801308fb1f60987"
 min_x = -130.20
 max_x = -42.91
 min_y = -289.86
@@ -1542,6 +1717,7 @@ max_y = -202.57
 [[area.maps]]
 image = "the_dread_palace__map_room2.webp"
 label = "Room2"
+sha256 = "31a52c9a00d44aeedb9f899e024b8f42797dd6cbe52c13272cac471f462c6f40"
 min_x = 131.18
 max_x = 225.83
 min_y = -264.99
@@ -1550,6 +1726,7 @@ max_y = -170.34
 [[area.maps]]
 image = "the_dread_palace__map_room6.webp"
 label = "Room6"
+sha256 = "98c9c0bed47dcf0ed0ac289abc909b1d5486ea28b5ec1984a10d43c70e60ce72"
 min_x = 439.81
 max_x = 534.71
 min_y = -562.74
@@ -1558,6 +1735,7 @@ max_y = -467.84
 [[area.maps]]
 image = "the_dread_palace__map_room7.webp"
 label = "Room7"
+sha256 = "725e47e23f7587e63bb93b72ebf0b49923ad0d9b16a80f33bee5be3f551d6809"
 min_x = 439.81
 max_x = 534.71
 min_y = -265.74
@@ -1566,6 +1744,7 @@ max_y = -170.84
 [[area.maps]]
 image = "the_dread_palace__map_hall1.webp"
 label = "Hall1"
+sha256 = "712cb1be292c9e38a4a358893df08ce4910abf2538fb6c2fb293a90b70c9799e"
 min_x = 30.52
 max_x = 131.70
 min_y = -186.41
@@ -1574,6 +1753,7 @@ max_y = -85.23
 [[area.maps]]
 image = "the_dread_palace__map_hall2.webp"
 label = "Hall2"
+sha256 = "01396aee5ce89143e4cfc0653010102209e3cc2150f2f8dbd72dd43662cad7a3"
 min_x = 30.52
 max_x = 137.12
 min_y = -284.97
@@ -1582,6 +1762,7 @@ max_y = -178.36
 [[area.maps]]
 image = "the_dread_palace__map_start.webp"
 label = "Start"
+sha256 = "fa1d5ebbb94630f76f19b91d05a9b4b0aeac3534f240ac5a3e4e89833e7b433e"
 min_x = -68.84
 max_x = 57.42
 min_y = -113.50
@@ -1590,6 +1771,7 @@ max_y = 12.76
 [[area.maps]]
 image = "the_dread_palace__map_hall5.webp"
 label = "Hall5"
+sha256 = "fffc457b6268a02f5673c92363eaa4bcd3660c81f0333979afe4b2c58b364d06"
 min_x = -97.16
 max_x = 47.40
 min_y = -424.64
@@ -1598,6 +1780,7 @@ max_y = -280.08
 [[area.maps]]
 image = "the_dread_palace__map_mainhall.webp"
 label = "Mainhall"
+sha256 = "b3ade238ff73004d32bd688166bb1bb1ff3c2e10f327b8ee65beaabed1df29fb"
 min_x = -92.23
 max_x = 75.51
 min_y = -280.80
@@ -1606,6 +1789,7 @@ max_y = -113.06
 [[area.maps]]
 image = "the_dread_palace__map_room5.webp"
 label = "Room5"
+sha256 = "2d1a9d0bbbe7aa592c9ad2a31fea8818cb81a66cad89e68364ebad0fc7da1996"
 min_x = -132.51
 max_x = 43.60
 min_y = -598.80
@@ -1614,6 +1798,7 @@ max_y = -422.70
 [[area.maps]]
 image = "the_dread_palace__map_room8.webp"
 label = "Room8"
+sha256 = "421a19f6aa8969051e8c8bfc9bb6fa6c7e3dc78ee9089689dc76734bc842325f"
 min_x = -472.99
 max_x = -238.08
 min_y = -408.88
@@ -1622,6 +1807,7 @@ max_y = -173.97
 [[area.maps]]
 image = "the_dread_palace__world_map.webp"
 label = "World Map"
+sha256 = "036e64fc09bdae4fdd33dd0890dd5c7a47e7a43cb587f45711bb49b32912f4e6"
 min_x = -342.47
 max_x = 417.44
 min_y = -596.96
@@ -1634,6 +1820,7 @@ name = "the_eyeless"
 [[area.maps]]
 image = "the_eyeless__world_map.webp"
 label = "World Map"
+sha256 = "d21796cc4d27ff80f0bf207439c47776ae26efcb3489d4938e2c6950730d9914"
 min_x = 212.62
 max_x = 487.49
 min_y = -244.62
@@ -1646,6 +1833,7 @@ name = "the_ravagers"
 [[area.maps]]
 image = "the_ravagers__int_map_section_01.webp"
 label = "Int Map Section 01"
+sha256 = "cd8b4a368c6a4a2547f11796d907f2416feddf312b010c74acadcedc2ba5ed07"
 min_x = 252.77
 max_x = 311.94
 min_y = 269.09
@@ -1654,6 +1842,7 @@ max_y = 328.26
 [[area.maps]]
 image = "the_ravagers__int_map_section_04c.webp"
 label = "Int Map Section 04C"
+sha256 = "a7246612a5a4641a2cd47210eaf89b545959f0d934e3e51f2ed22222f778f063"
 min_x = 1140.64
 max_x = 1228.06
 min_y = -452.76
@@ -1662,6 +1851,7 @@ max_y = -365.35
 [[area.maps]]
 image = "the_ravagers__map_section_05.webp"
 label = "Section 05"
+sha256 = "de837593c2d5611f0c3782410ecea3683e7b26a226f595dfeb997fcdd18be547"
 min_x = 868.34
 max_x = 1008.32
 min_y = 902.79
@@ -1670,6 +1860,7 @@ max_y = 1042.77
 [[area.maps]]
 image = "the_ravagers__map_section_02.webp"
 label = "Section 02"
+sha256 = "63627dc8c16c3aa1b212c4c493f478f838b1578e2a9c5f70da764e80cbfffa35"
 min_x = 1070.07
 max_x = 1247.51
 min_y = -365.80
@@ -1680,6 +1871,7 @@ max_z = 187.83
 [[area.maps]]
 image = "the_ravagers__int_map_section_04b.webp"
 label = "Int Map Section 04B"
+sha256 = "91de6ed31c121c21507848489f4692edf5618bcbf85fccb4b024038e8678f874"
 min_x = 1226.33
 max_x = 1444.36
 min_y = -140.69
@@ -1688,6 +1880,7 @@ max_y = 77.34
 [[area.maps]]
 image = "the_ravagers__map_section_04.webp"
 label = "Section 04"
+sha256 = "2451205ccacc8001ae3083760ef5a9cf91c1bcb596f550177f1b915e11622043"
 min_x = 1203.17
 max_x = 1466.20
 min_y = 112.48
@@ -1696,6 +1889,7 @@ max_y = 375.52
 [[area.maps]]
 image = "the_ravagers__int_map_section_04a.webp"
 label = "Int Map Section 04A"
+sha256 = "4c4cd13049e46e7aaf604c7989151fc1ec4c8ad256ff7e611be21391a9afe8af"
 min_x = 1228.93
 max_x = 1505.61
 min_y = 45.77
@@ -1704,6 +1898,7 @@ max_y = 322.45
 [[area.maps]]
 image = "the_ravagers__map_section_01_b.webp"
 label = "Section 01 B"
+sha256 = "4c2a17b798a5c7ebc0907cf337d714f6ca280d923eadcf7fa5305554029b3ef6"
 min_x = 170.41
 max_x = 519.69
 min_y = 25.77
@@ -1712,6 +1907,7 @@ max_y = 375.04
 [[area.maps]]
 image = "the_ravagers__map_section_03.webp"
 label = "Section 03"
+sha256 = "67ad805d8cf4543d421a7201795a766de6beabf26462f8bf46efaeaecc3d141a"
 min_x = 699.75
 max_x = 1121.45
 min_y = -575.35
@@ -1720,6 +1916,7 @@ max_y = -153.65
 [[area.maps]]
 image = "the_ravagers__map_section_01_a.webp"
 label = "Section 01 A"
+sha256 = "ca4aa20dbee6488fe6f4c396b2b1e5abbc6523164d7cee2fc2b822bc1e45c6ed"
 min_x = -373.32
 max_x = 377.71
 min_y = -178.13
@@ -1728,6 +1925,7 @@ max_y = 572.89
 [[area.maps]]
 image = "the_ravagers__world_map.webp"
 label = "World Map"
+sha256 = "254439464724db91aa822e444ef27539f3bc704854af19fb6eb7048f92cc15c5"
 min_x = -888.70
 max_x = 2224.92
 min_y = -1204.32
@@ -1740,6 +1938,7 @@ name = "toborros_courtyard"
 [[area.maps]]
 image = "toborros_courtyard__map1.webp"
 label = "1"
+sha256 = "97686de400d6e16d2e349ff0e63ea520c45047080487099c677706c011c757bc"
 min_x = -68.17
 max_x = 67.92
 min_y = -37.37
@@ -1748,6 +1947,7 @@ max_y = 98.72
 [[area.maps]]
 image = "toborros_courtyard__world_map.webp"
 label = "World Map"
+sha256 = "75f221342ce7105ba07bf3c94bc6a32d477a8f0df8ab3a9cf9ec453a027edba1"
 min_x = -69.01
 max_x = 68.51
 min_y = -37.89
@@ -1760,6 +1960,7 @@ name = "xenoanalyst"
 [[area.maps]]
 image = "xenoanalyst__world_map.webp"
 label = "World Map"
+sha256 = "0f67e733471a80072e51dcffb3f1235d3b57995c7438786574da6f833ccd0d9d"
 min_x = -94.49
 max_x = 135.44
 min_y = -166.31

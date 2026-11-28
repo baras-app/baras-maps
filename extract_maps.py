@@ -6,7 +6,7 @@ the game area with the same id, reads its map pages from the game's object
 database and writes, in this repository:
 
   maps/<area>__<page>.webp   the page image
-  pages.toml                 every page with the world area it covers
+  pages.toml                 every page with the world area it covers and its image's SHA-256
 
 Run through `just extract-maps` in the BARAS repository: it needs the ability extractor's modules and
 venv (zstandard) and ImageMagick's `magick`.
@@ -26,6 +26,7 @@ What the game stores, checked against real fights (2026-11):
 from __future__ import annotations
 
 import argparse
+import hashlib
 import re
 import subprocess
 import sys
@@ -180,7 +181,8 @@ def main() -> int:
         lines += ["", "[[area]]", f"id = {log_id}", f'name = "{wanted[log_id]}"']
         all_bounds = [b for _, _, b in ordered]
         for name, image, bounds in ordered:
-            lines += ["", "[[area.maps]]", f'image = "{image}"', f'label = "{page_label(name)}"']
+            sha256 = hashlib.sha256((args.out / "maps" / image).read_bytes()).hexdigest()
+            lines += ["", "[[area.maps]]", f'image = "{image}"', f'label = "{page_label(name)}"', f'sha256 = "{sha256}"']
             stacked = is_stacked(bounds, all_bounds)
             stacked_pages += stacked
             lines += [f"{key} = {value:.2f}" for key, value in bounds.items() if stacked or not key.endswith("_z")]
