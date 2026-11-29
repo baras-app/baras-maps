@@ -4,12 +4,13 @@ Map images for the combat replay in [BARAS](https://github.com/baras-app/baras).
 an area the first time a fight there is replayed, and keeps them.
 
 - `maps/<area>__<page>.webp`: one image per map page of an area.
-- `pages.toml`: every page with the world rectangle it covers (metres, combat-log coordinates), smallest
-  first. A page has a height range only where another page is stacked above or below it.
+- `pages.v2.toml`: every page with the world rectangle and height range it covers (metres, combat-log
+  coordinates), smallest first.
+- `pages.toml`: the index of BARAS up to v2026.11.27, kept as it is for those releases.
 - `extract_maps.py`: generates both from the game client. Run `just extract-maps` in the BARAS repository
   after a game patch; do not edit the output by hand.
 
-The app reads `pages.toml` and the images from the `main` branch, so a push here reaches users without an
+The app reads `pages.v2.toml` and the images from the `main` branch, so a push here reaches users without an
 app release. File names are permanent: the app never re-downloads an image it already has.
 
 ## Disclaimer
