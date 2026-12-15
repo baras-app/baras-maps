@@ -28,6 +28,274 @@ min_z = -34.53
 max_z = 96.25
 
 [[area]]
+id = 945872057669684
+name = "children_of_nul"
+
+[[area.maps]]
+image = "children_of_nul__engineering_vents_4.webp"
+label = "Engineering Vents 4"
+sha256 = "e6cc7f9abfa1349239e98679dffb9da06d6c3f83cfcd7af4891f49ae60065fa0"
+min_x = -675.38
+max_x = -653.46
+min_y = 3660.55
+max_y = 3682.47
+min_z = 2255.70
+max_z = 2266.84
+
+[[area.maps]]
+image = "children_of_nul__engineering_maintenance_6.webp"
+label = "Engineering Maintenance 6"
+sha256 = "39e3d9c75b082f73ca0a8b76a5d0fcc45e8d4220969fae941b6066f8720bdb07"
+min_x = -601.34
+max_x = -534.35
+min_y = 3641.40
+max_y = 3708.40
+min_z = 2238.90
+max_z = 2258.95
+
+[[area.maps]]
+image = "children_of_nul__engineering_vents_3.webp"
+label = "Engineering Vents 3"
+sha256 = "85a99f17bc9609a42673a55a3341c9472b69ef2e00488480a9080b125f00e5c8"
+min_x = -741.45
+max_x = -671.46
+min_y = 3628.25
+max_y = 3698.24
+min_z = 2266.31
+max_z = 2307.16
+
+[[area.maps]]
+image = "children_of_nul__boss_1.webp"
+label = "Boss 1"
+sha256 = "7af86e281cbf7e43e1f1e3d12bc0a3872afdde2c63cc509a21b38b8c573370c3"
+min_x = -395.17
+max_x = -319.76
+min_y = -389.95
+max_y = -314.54
+min_z = 168.82
+max_z = 190.57
+
+[[area.maps]]
+image = "children_of_nul__entrance_2.webp"
+label = "Entrance 2"
+sha256 = "9fdd855536e546ba04a6362467baf05654b90985b2aa9cded1b5563ea075d16f"
+min_x = -418.95
+max_x = -337.08
+min_y = -316.14
+max_y = -234.27
+min_z = 172.29
+max_z = 204.51
+
+[[area.maps]]
+image = "children_of_nul__beam_room.webp"
+label = "Beam Room"
+sha256 = "f6947ceb523bf6f5bd6c061fe3e6e1b0f41b6de9a69bd09d468f3d8bad5cace9"
+min_x = -145.14
+max_x = -61.61
+min_y = -437.21
+max_y = -353.68
+min_z = 176.18
+max_z = 189.88
+
+[[area.maps]]
+image = "children_of_nul__command_module.webp"
+label = "Command Module"
+sha256 = "ad7454601f62ab8eb458c3db2e56af332ec6c310ee5148e0995de7ba7f1c57b0"
+min_x = -46.03
+max_x = 41.20
+min_y = 3417.50
+max_y = 3504.73
+min_z = 2663.41
+max_z = 2680.56
+
+[[area.maps]]
+image = "children_of_nul__engineering_maintenance_2.webp"
+label = "Engineering Maintenance 2"
+sha256 = "8358bb21bc45d72d39310ae179d61b9006fb004b0b0c2cdc4a7fcddd172d7cdf"
+min_x = -815.73
+max_x = -726.32
+min_y = 3601.16
+max_y = 3690.57
+min_z = 2287.18
+max_z = 2305.88
+
+[[area.maps]]
+image = "children_of_nul__engineering_hall_1.webp"
+label = "Engineering Hall 1"
+sha256 = "382fa32ea990fbe45481e680a2dc0b97f300bed09235b177e3256e97ef5ee552"
+min_x = -847.67
+max_x = -756.76
+min_y = 3513.77
+max_y = 3604.68
+min_z = 2298.95
+max_z = 2305.88
+
+[[area.maps]]
+image = "children_of_nul__engineering_hall_5.webp"
+label = "Engineering Hall 5"
+sha256 = "00d57a553986cf192f64dfb1fccbb150150c5678a5e72f853927f37d06a5f4ec"
+min_x = -659.55
+max_x = -564.15
+min_y = 3641.59
+max_y = 3736.99
+min_z = 2251.40
+max_z = 2258.88
+
+[[area.maps]]
+image = "children_of_nul__engineering.webp"
+label = "Engineering"
+sha256 = "08667cb064be8bbc825d334923599862a0c7f9ad7108b42c261e01b43405547b"
+min_x = -538.41
+max_x = -435.22
+min_y = 3639.81
+max_y = 3743.00
+min_z = 2222.32
+max_z = 2247.03
+
+[[area.maps]]
+image = "children_of_nul__boss_2.webp"
+label = "Boss 2"
+sha256 = "e4aec9decdb79721b5b9ca686afe8de192bcfcd2412aa07761a0319a79ee9387"
+min_x = -336.85
+max_x = -226.66
+min_y = -567.27
+max_y = -457.08
+min_z = 188.15
+max_z = 215.75
+
+[[area.maps]]
+image = "children_of_nul__central_level_1.webp"
+label = "Central Level 1"
+sha256 = "c47ff569592ad14495a57c879c35c50cf63158e63a5d692beb429a4fee322b57"
+min_x = 1153.74
+max_x = 1274.75
+min_y = -2718.64
+max_y = -2597.63
+min_z = 152.86
+max_z = 178.64
+
+[[area.maps]]
+image = "children_of_nul__hallway_3.webp"
+label = "Hallway 3"
+sha256 = "bb27b2f0ad13a5d5969c0f49cc005eb3ac9c47481ff844ff5f7c29ae8e7b5e41"
+min_x = -397.05
+max_x = -275.28
+min_y = -574.31
+max_y = -452.54
+min_z = 169.22
+max_z = 197.64
+
+[[area.maps]]
+image = "children_of_nul__bridge.webp"
+label = "Bridge"
+sha256 = "f8be39e988c0402e1ff6dce25a740408ad0721287412e443c2cb7c193835e988"
+min_x = -106.02
+max_x = 26.59
+min_y = 3396.14
+max_y = 3528.74
+min_z = 2572.37
+max_z = 2602.42
+
+[[area.maps]]
+image = "children_of_nul__hallway_1.webp"
+label = "Hallway 1"
+sha256 = "f14bc1f1d87a06e6408a74ba3d1fc8bef11fd6e78470ab0fb42dfc39451f3a45"
+min_x = -426.62
+max_x = -287.94
+min_y = -526.65
+max_y = -387.97
+min_z = 172.29
+max_z = 210.24
+
+[[area.maps]]
+image = "children_of_nul__hallway_2.webp"
+label = "Hallway 2"
+sha256 = "eb6182f4848d68c52172df4b02de6c078db65775d8e9c769ecfd172faaaff5d7"
+min_x = -241.92
+max_x = -95.06
+min_y = -583.46
+max_y = -436.59
+min_z = 176.94
+max_z = 217.65
+
+[[area.maps]]
+image = "children_of_nul__hangar_level.webp"
+label = "Hangar Level"
+sha256 = "da25f7a42b0a9c32eb27a8c8d6ef4e122a452a4d66e8ccc6759d5c9a796c88f7"
+min_x = -1001.49
+max_x = -841.06
+min_y = 3378.29
+max_y = 3538.72
+min_z = 2369.05
+max_z = 2391.34
+
+[[area.maps]]
+image = "children_of_nul__entrance.webp"
+label = "Entrance"
+sha256 = "a1f5eeed3be80e68d0b8618b54fe0db0e85e1454b2ac8cb8745a94eb159175be"
+min_x = -485.54
+max_x = -324.49
+min_y = -234.28
+max_y = -73.23
+min_z = 172.29
+max_z = 204.75
+
+[[area.maps]]
+image = "children_of_nul__boss_3.webp"
+label = "Boss 3"
+sha256 = "d8e04715c042ba1c8e92dcf144b237b18580562cdec66dfc5e8bbffebb3388c2"
+min_x = -225.90
+max_x = -62.50
+min_y = -325.71
+max_y = -162.32
+min_z = 168.03
+max_z = 216.26
+
+[[area.maps]]
+image = "children_of_nul__beast_pen.webp"
+label = "Beast Pen"
+sha256 = "d04363a9bc7647afc14c4661336b37d685f8bd9ed23a475dedb2bd2fc9b27f41"
+min_x = -321.19
+max_x = -131.88
+min_y = -628.55
+max_y = -439.23
+min_z = 153.72
+max_z = 191.00
+
+[[area.maps]]
+image = "children_of_nul__central_level_2.webp"
+label = "Central Level 2"
+sha256 = "05d319525309c72d696ec28fcc80e5081a25834369a1c2a498a6a930fa60984b"
+min_x = 1069.02
+max_x = 1281.78
+min_y = -2806.73
+max_y = -2593.97
+min_z = 173.34
+max_z = 205.01
+
+[[area.maps]]
+image = "children_of_nul__world.webp"
+label = "World"
+sha256 = "3b2953fd83b3ed196d572160ee1f5845d9c5f5b2a35e9aef6e4b4e7214706b5b"
+min_x = -595.18
+max_x = 128.53
+min_y = -653.94
+max_y = 69.77
+min_z = 26.97
+max_z = 295.08
+
+[[area.maps]]
+image = "children_of_nul__world_map.webp"
+label = "World Map"
+sha256 = "2c85fe684c40e7c2d3e46bd09dfc84164758635de607bf3901759fd65b48edbc"
+min_x = -1233.96
+max_x = 265.24
+min_y = 2815.54
+max_y = 4314.74
+min_z = 2098.98
+max_z = 3787.51
+
+[[area]]
 id = 137438956902
 name = "civil_war"
 
